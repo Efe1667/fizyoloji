@@ -1,0 +1,3541 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fizyoloji Ders Notları - Kapsamlı Çalışma Rehberi</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.7;
+  color: #2c3e50;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header {
+  background: linear-gradient(135deg, #c31432, #240b36);
+  color: white;
+  padding: 40px;
+  text-align: center;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+header h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+header p {
+  font-size: 1.2em;
+  opacity: 0.9;
+}
+
+nav.toc {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+nav.toc h2 {
+  color: #c31432;
+  margin-bottom: 15px;
+  border-bottom: 3px solid #c31432;
+  padding-bottom: 10px;
+}
+
+nav.toc ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 10px;
+}
+
+nav.toc a {
+  display: block;
+  padding: 12px 18px;
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+nav.toc a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(245, 87, 108, 0.4);
+}
+
+section.konu {
+  background: white;
+  padding: 35px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+section.konu > h2 {
+  color: #c31432;
+  font-size: 2em;
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 4px double #c31432;
+}
+
+section.konu h3 {
+  color: #240b36;
+  margin-top: 25px;
+  margin-bottom: 15px;
+  padding: 10px 15px;
+  background: linear-gradient(90deg, #e0c3fc 0%, #8ec5fc 100%);
+  border-radius: 8px;
+  border-left: 5px solid #c31432;
+}
+
+section.konu h4 {
+  color: #c31432;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-size: 1.15em;
+}
+
+section.konu p {
+  margin-bottom: 12px;
+  text-align: justify;
+}
+
+section.konu ul, section.konu ol {
+  margin: 15px 0 15px 30px;
+}
+
+section.konu li {
+  margin-bottom: 8px;
+}
+
+.bilgi-kutu {
+  background: linear-gradient(135deg, #fff3cd 0%, #ffe69c 100%);
+  padding: 20px;
+  border-left: 5px solid #f6c23e;
+  margin: 20px 0;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(246, 194, 62, 0.2);
+}
+
+.bilgi-kutu h4 {
+  color: #856404;
+  margin-bottom: 10px;
+}
+
+.onemli {
+  background: linear-gradient(135deg, #f8d7da 0%, #f5a8b0 100%);
+  padding: 20px;
+  border-left: 5px solid #e74a3b;
+  margin: 20px 0;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(231, 74, 59, 0.2);
+}
+
+.onemli h4 {
+  color: #721c24;
+  margin-bottom: 10px;
+}
+
+.tanım {
+  background: linear-gradient(135deg, #d4edda 0%, #a8dfb6 100%);
+  padding: 20px;
+  border-left: 5px solid #1cc88a;
+  margin: 20px 0;
+  border-radius: 8px;
+}
+
+.tanım h4 {
+  color: #155724;
+  margin-bottom: 10px;
+}
+
+.formul {
+  background: #2c3e50;
+  color: #ecf0f1;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  font-family: 'Courier New', monospace;
+  font-size: 1.2em;
+  margin: 20px 0;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.formul strong {
+  color: #f6c23e;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  background: white;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+table thead {
+  background: linear-gradient(135deg, #c31432 0%, #240b36 100%);
+  color: white;
+}
+
+table th, table td {
+  padding: 12px 18px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+table tbody tr:nth-child(even) {
+  background: #f8f9fa;
+}
+
+table tbody tr:hover {
+  background: #e0c3fc;
+}
+
+/* Diagram alanları */
+.diagram-alani {
+  background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+  padding: 25px;
+  border-radius: 15px;
+  margin: 25px 0;
+  text-align: center;
+  border: 2px dashed #1976d2;
+}
+
+.diagram-alani svg {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Test / Quiz stilleri */
+.quiz-container {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+  padding: 30px;
+  border-radius: 15px;
+  margin-top: 30px;
+  box-shadow: 0 10px 30px rgba(245, 87, 108, 0.3);
+}
+
+.quiz-container h3 {
+  color: white;
+  background: rgba(0,0,0,0.3);
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  margin-bottom: 25px;
+  border-left: none;
+}
+
+.soru {
+  background: rgba(255,255,255,0.95);
+  color: #2c3e50;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.soru .soru-basligi {
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #c31432;
+  font-size: 1.05em;
+}
+
+.secenek {
+  display: block;
+  padding: 12px 18px;
+  margin: 8px 0;
+  background: #f8f9fa;
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.secenek:hover {
+  background: #e9ecef;
+  border-color: #c31432;
+  transform: translateX(5px);
+}
+
+.secenek.dogru {
+  background: linear-gradient(135deg, #d4edda 0%, #28a745 100%);
+  color: white;
+  border-color: #28a745;
+  animation: pulse 0.5s;
+}
+
+.secenek.yanlis {
+  background: linear-gradient(135deg, #f8d7da 0%, #dc3545 100%);
+  color: white;
+  border-color: #dc3545;
+  animation: shake 0.5s;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+  100% { transform: scale(1); }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-10px); }
+  75% { transform: translateX(10px); }
+}
+
+.aciklama {
+  margin-top: 12px;
+  padding: 12px;
+  background: #fff3cd;
+  border-left: 4px solid #f6c23e;
+  border-radius: 6px;
+  font-size: 0.95em;
+  display: none;
+}
+
+.aciklama.goster {
+  display: block;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.skor-panel {
+  background: white;
+  color: #2c3e50;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.skor-panel h4 {
+  color: #c31432;
+  margin-bottom: 10px;
+  font-size: 1.3em;
+}
+
+.skor-deger {
+  font-size: 3em;
+  font-weight: bold;
+  color: #28a745;
+  margin: 10px 0;
+}
+
+.progress-bar {
+  background: #e9ecef;
+  height: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+.progress-fill {
+  background: linear-gradient(90deg, #28a745, #20c997);
+  height: 100%;
+  width: 0%;
+  transition: width 0.5s ease;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: white;
+  opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header h1 { font-size: 1.8em; }
+  section.konu { padding: 20px; }
+  nav.toc ul { grid-template-columns: 1fr; }
+  table { font-size: 0.9em; }
+  table th, table td { padding: 8px; }
+}
+
+/* Akış diyagramı için */
+.akis-diyagrami {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 25px 0;
+}
+
+.akis-kutusu {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 15px 25px;
+  border-radius: 10px;
+  margin: 5px 0;
+  min-width: 250px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+  font-weight: 500;
+}
+
+.akis-ok {
+  font-size: 2em;
+  color: #c31432;
+  margin: 5px 0;
+}
+
+.kalp-diagram {
+  background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+  padding: 20px;
+  border-radius: 15px;
+  margin: 20px 0;
+}
+
+/* Renkli kutular */
+.info-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.info-card {
+  padding: 18px;
+  border-radius: 10px;
+  color: white;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+.card-blue { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); color: #003049; }
+.card-pink { background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); color: #660022; }
+.card-green { background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); color: #003322; }
+.card-orange { background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%); color: #660011; }
+.card-purple { background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%); color: #330033; }
+
+.info-card strong {
+  display: block;
+  font-size: 1.5em;
+  margin-bottom: 5px;
+}
+
+.btn-reset {
+  background: linear-gradient(135deg, #c31432 0%, #240b36 100%);
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1em;
+  font-weight: 600;
+  margin: 20px auto;
+  display: block;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+.btn-reset:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+<h1>🫀 FİZYOLOJİ DERS NOTLARI 🫁</h1>
+<p>Dolaşım Sistemi • Fizyolojiye Giriş • Sinir-Kas Sistemi • Solunum Sistemi</p>
+<p style="margin-top:10px; font-size:1em;">📚 Kapsamlı Konu Anlatımı ve 80 Soruluk Etkileşimli Test</p>
+</header>
+
+<nav class="toc">
+<h2>📖 İÇİNDEKİLER</h2>
+<ul>
+<li><a href="#bolum1">1️⃣ Dolaşım Sistemi Fizyolojisi</a></li>
+<li><a href="#test1">📝 Dolaşım Testi (20 Soru)</a></li>
+<li><a href="#bolum2">2️⃣ Fizyolojiye Giriş</a></li>
+<li><a href="#test2">📝 Fizyolojiye Giriş Testi (20 Soru)</a></li>
+<li><a href="#bolum3">3️⃣ Sinir-Kas Fizyolojisi</a></li>
+<li><a href="#test3">📝 Sinir-Kas Testi (20 Soru)</a></li>
+<li><a href="#bolum4">4️⃣ Solunum Sistemi Fizyolojisi</a></li>
+<li><a href="#test4">📝 Solunum Testi (20 Soru)</a></li>
+</ul>
+</nav>
+
+<!-- ============================== -->
+<!-- BÖLÜM 1: DOLAŞIM SİSTEMİ -->
+<!-- ============================== -->
+<section class="konu" id="bolum1">
+<h2>1️⃣ DOLAŞIM SİSTEMİ FİZYOLOJİSİ</h2>
+
+<h3>🎯 Dolaşım Sisteminin Temel Görevleri</h3>
+<p>Dolaşım sistemi, vücudumuzun en önemli taşıma sistemidir. Tıpkı bir şehirdeki yol ağı gibi, vücudumuzda her şeyi gerektiği yere ulaştırır.</p>
+
+<div class="bilgi-kutu">
+<h4>📌 Dolaşım Sisteminin 5 Temel Fonksiyonu:</h4>
+<ul>
+<li><strong>1. Gaz Taşıma:</strong> Oksijen (O₂) ve karbondioksit (CO₂) taşınması</li>
+<li><strong>2. Besin Taşıma:</strong> Sindirim sisteminden besinlerin alınıp gerekli yerlere taşınması</li>
+<li><strong>3. Atık Taşıma:</strong> Fazla su ve metabolik atıkların böbreklere taşınması</li>
+<li><strong>4. Isı Regülasyonu:</strong> Vücut içinde açığa çıkan ısının vücut yüzeyine dağıtılması</li>
+<li><strong>5. Hormon Taşıma:</strong> Endokrin salgıların hedef hücre ve organlara taşınması</li>
+</ul>
+</div>
+
+<h3>🧠 Dolaşım Sisteminin Temel Prensipleri</h3>
+<ol>
+<li><strong>Lokal Kontrol:</strong> Vücuttaki tüm dokuların kan akımı, her zaman doku gereksinimlerine göre hassas biçimde kontrol edilir.</li>
+<li><strong>Kalp Debisi Kontrolü:</strong> Kalp debisi başlıca lokal doku akımları tarafından kontrol edilir.</li>
+<li><strong>Basınç Düzenlemesi:</strong> Arteriyel basınç, genellikle lokal akım kontrolü ya da kalp debisi kontrolünden bağımsız olarak düzenlenir.</li>
+</ol>
+
+<h3>🔄 Dolaşımın İki Ayrı Yolu</h3>
+
+<div class="info-cards">
+<div class="info-card card-pink">
+<strong>🩸 Sistemik Dolaşım</strong>
+Büyük Dolaşım<br>Vücut → Kalp
+</div>
+<div class="info-card card-blue">
+<strong>🫁 Pulmoner Dolaşım</strong>
+Küçük Dolaşım<br>Kalp → Akciğer
+</div>
+</div>
+
+<div class="diagram-alani">
+<h4>Kan Dolaşımı Yolu</h4>
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+<!-- Sol Kalp -->
+<rect x="300" y="50" width="100" height="140" rx="10" fill="#e74c3c" stroke="#c0392b" stroke-width="2"/>
+<text x="350" y="80" text-anchor="middle" fill="white" font-weight="bold">SOL KALP</text>
+<text x="350" y="105" text-anchor="middle" fill="white" font-size="11">Sol Atriyum</text>
+<text x="350" y="130" text-anchor="middle" fill="white" font-size="11">(Mitral K.)</text>
+<text x="350" y="155" text-anchor="middle" fill="white" font-size="11">Sol Ventrikül</text>
+<text x="350" y="180" text-anchor="middle" fill="white" font-size="11">(Aort K.)</text>
+
+<!-- Sağ Kalp -->
+<rect x="400" y="50" width="100" height="140" rx="10" fill="#3498db" stroke="#2980b9" stroke-width="2"/>
+<text x="450" y="80" text-anchor="middle" fill="white" font-weight="bold">SAĞ KALP</text>
+<text x="450" y="105" text-anchor="middle" fill="white" font-size="11">Sağ Atriyum</text>
+<text x="450" y="130" text-anchor="middle" fill="white" font-size="11">(Trikuspit)</text>
+<text x="450" y="155" text-anchor="middle" fill="white" font-size="11">Sağ Ventrikül</text>
+<text x="450" y="180" text-anchor="middle" fill="white" font-size="11">(Pulm. K.)</text>
+
+<!-- Akciğer -->
+<ellipse cx="200" cy="250" rx="120" ry="60" fill="#a8dadc" stroke="#457b9d" stroke-width="2"/>
+<text x="200" y="250" text-anchor="middle" fill="#1d3557" font-weight="bold" font-size="18">AKCİĞERLER</text>
+<text x="200" y="275" text-anchor="middle" fill="#1d3557" font-size="12">Gaz Değişimi</text>
+
+<!-- Vücut -->
+<ellipse cx="600" cy="250" rx="120" ry="60" fill="#f1c40f" stroke="#f39c12" stroke-width="2"/>
+<text x="600" y="250" text-anchor="middle" fill="#5c3c00" font-weight="bold" font-size="18">VÜCUT DOKULARI</text>
+<text x="600" y="275" text-anchor="middle" fill="#5c3c00" font-size="12">O₂ Kullanımı</text>
+
+<!-- Oklar -->
+<!-- Pulm arter: Sağ kalp -> Akciğer -->
+<path d="M 400 190 Q 280 230 230 225" stroke="#3498db" stroke-width="4" fill="none" marker-end="url(#arrowblue)"/>
+<text x="310" y="215" fill="#2980b9" font-size="11" font-weight="bold">Pulm. Arter (kirli kan)</text>
+
+<!-- Pulm ven: Akciğer -> Sol kalp -->
+<path d="M 220 210 Q 290 140 300 140" stroke="#e74c3c" stroke-width="4" fill="none" marker-end="url(#arrowred)"/>
+<text x="230" y="170" fill="#c0392b" font-size="11" font-weight="bold">Pulm. Ven (temiz kan)</text>
+
+<!-- Aort: Sol kalp -> Vücut -->
+<path d="M 400 130 Q 530 180 510 220" stroke="#e74c3c" stroke-width="4" fill="none" marker-end="url(#arrowred)"/>
+<text x="470" y="170" fill="#c0392b" font-size="11" font-weight="bold">Aort</text>
+
+<!-- Vena Kava: Vücut -> Sağ kalp -->
+<path d="M 570 210 Q 500 140 490 160" stroke="#3498db" stroke-width="4" fill="none" marker-end="url(#arrowblue)"/>
+<text x="540" y="210" fill="#2980b9" font-size="11" font-weight="bold">Vena Kava</text>
+
+<!-- Arrow markers -->
+<defs>
+<marker id="arrowred" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+<polygon points="0 0, 10 3, 0 6" fill="#e74c3c"/>
+</marker>
+<marker id="arrowblue" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+<polygon points="0 0, 10 3, 0 6" fill="#3498db"/>
+</marker>
+</defs>
+
+<!-- Başlıklar -->
+<text x="400" y="30" text-anchor="middle" fill="#2c3e50" font-size="16" font-weight="bold">KAN DOLAŞIM YOLU</text>
+<text x="200" y="340" text-anchor="middle" fill="#c0392b" font-size="13" font-weight="bold">PULMONER DOLAŞIM</text>
+<text x="600" y="340" text-anchor="middle" fill="#c0392b" font-size="13" font-weight="bold">SİSTEMİK DOLAŞIM</text>
+</svg>
+</div>
+
+<h3>🩸 Kanın Yapısı ve Dağılımı</h3>
+
+<div class="tanım">
+<h4>Kan nedir?</h4>
+<p>Kan; protein ve inorganik tuzları içeren <strong>visköz (iç sürtünmeli) sulu bir çözelti</strong> ile bu çözelti içinde süspansiyon halindeki çeşitli tipte hücrelerden oluşur.</p>
+</div>
+
+<h4>📊 Kan ile İlgili Önemli Sayılar:</h4>
+<div class="info-cards">
+<div class="info-card card-pink">
+<strong>4-5 litre</strong>
+Yetişkin kan miktarı
+</div>
+<div class="info-card card-orange">
+<strong>%8</strong>
+Vücut ağırlığındaki kan oranı
+</div>
+<div class="info-card card-purple">
+<strong>%45</strong>
+Şekilli elemanlar
+</div>
+<div class="info-card card-blue">
+<strong>%55</strong>
+Plazma
+</div>
+</div>
+
+<h4>🔍 Kanın Vücutta Dağılımı:</h4>
+<table>
+<thead>
+<tr><th>Bölge</th><th>Toplam Kan Yüzdesi</th><th>Alt Grup</th><th>Yüzde</th></tr>
+</thead>
+<tbody>
+<tr><td rowspan="1"><strong>Kalp</strong></td><td>%7</td><td>-</td><td>-</td></tr>
+<tr><td rowspan="3"><strong>Sistemik Dolaşım</strong></td><td rowspan="3">%84</td><td>Arterler</td><td>%13</td></tr>
+<tr><td>Arteriyol + Kapiller</td><td>%7</td></tr>
+<tr><td>Ven + Venüller</td><td>%64</td></tr>
+<tr><td><strong>Pulmoner Dolaşım</strong></td><td>%9</td><td>-</td><td>-</td></tr>
+</tbody>
+</table>
+
+<div class="onemli">
+<h4>⚠️ Kritik Bilgi:</h4>
+<p>Kanın <strong>%64'ü ven ve venüllerde</strong> bulunur! Bu nedenle venler "kan deposu" olarak görev yapar. Bu bilgi çok önemlidir ve sıklıkla sorulur.</p>
+</div>
+
+<h3>💧 Kan Akımı ve Kalp Debisi</h3>
+
+<div class="tanım">
+<h4>Kan Akımı</h4>
+<p>Birim zamanda dolaşımın belirli bir noktasından geçen kan miktarıdır.</p>
+<p><strong>Normal değer: 5000 ml/dk</strong></p>
+</div>
+
+<div class="tanım">
+<h4>Kalp Debisi (Kardiak Output)</h4>
+<p>Birim zamanda kalp tarafından pompalanan kan miktarıdır.</p>
+<p><strong>Normal değer: 5000 ml/dk</strong></p>
+</div>
+
+<h3>📏 Kan Basıncı</h3>
+
+<div class="tanım">
+<h4>Kan Basıncı Tanımı</h4>
+<p>Kanın damar çeperinin herhangi bir birim alanına uyguladığı basınçtır.</p>
+<p><strong>Birim:</strong> mmHg (milimetre cıva) veya cmH₂O</p>
+<p><strong>Dönüşüm:</strong> 1 mmHg = 1.36 cmH₂O</p>
+</div>
+
+<h4>İki Tip Kan Basıncı:</h4>
+<div class="info-cards">
+<div class="info-card card-pink">
+<strong>Sistolik Basınç</strong>
+Ventrikül kasılması (sistol) sırasında ölçülen basınç<br>
+<em>Semilunar kapaklar açık</em><br>
+Normal: ~120 mmHg
+</div>
+<div class="info-card card-blue">
+<strong>Diyastolik Basınç</strong>
+Ventrikül gevşemesi (diyastol) sırasında ölçülen basınç<br>
+<em>Semilunar kapaklar kapalı</em><br>
+Normal: ~80 mmHg
+</div>
+</div>
+
+<h4>🧮 Önemli Formüller:</h4>
+
+<div class="formul">
+<strong>Ortalama Arteriyel Basınç (OAB):</strong><br>
+OAB = (2/3 × Diyastolik Basınç) + (1/3 × Sistolik Basınç)<br>
+≈ <strong>100 mmHg</strong>
+</div>
+
+<div class="formul">
+<strong>Nabız Basıncı:</strong><br>
+Nabız Basıncı = Sistolik Basınç − Diyastolik Basınç<br>
+≈ <strong>40 mmHg</strong>
+</div>
+
+<div class="bilgi-kutu">
+<h4>💡 Nabız Basıncını Etkileyen İki Faktör:</h4>
+<ol>
+<li><strong>Kalbin vurum hacmi</strong> (stroke volume)</li>
+<li><strong>Arter sisteminin total kompliansı</strong> (total gerilebilme yeteneği)</li>
+</ol>
+</div>
+
+<h3>⏱️ Kalp Siklusu</h3>
+
+<div class="formul">
+<strong>Toplam Süre: 0.8 saniye</strong><br>
+Sistol (Kasılma): 0.3 saniye<br>
+Diyastol (Gevşeme): 0.5 saniye
+</div>
+
+<h3>📐 Dolaşım Sisteminin Farklı Bölümlerindeki Basınçlar</h3>
+
+<table>
+<thead>
+<tr><th>Bölge</th><th>Sistolik / Diyastolik Basınç (mmHg)</th></tr>
+</thead>
+<tbody>
+<tr><td>Arterler (Aort)</td><td><strong>120 / 80</strong></td></tr>
+<tr><td>Sol Ventrikül</td><td>120 / 1</td></tr>
+<tr><td>Sol Atriyum</td><td>12 / 1</td></tr>
+<tr><td>Sağ Ventrikül</td><td>25 / -1</td></tr>
+<tr><td>Sağ Atriyum</td><td>6 / -2</td></tr>
+<tr><td>Pulmoner Arter</td><td><strong>25 / 10</strong></td></tr>
+<tr><td>Vena Porta</td><td>10 / 12</td></tr>
+</tbody>
+</table>
+
+<div class="onemli">
+<h4>📌 Pulmoner Arter Basıncı:</h4>
+<ul>
+<li>Sistolik: 25 mmHg</li>
+<li>Diyastolik: 8-10 mmHg</li>
+<li>Ortalama: 15 mmHg</li>
+</ul>
+<p>Pulmoner basınçlar sistemik basınçtan çok daha düşüktür (yaklaşık 1/6 oranında).</p>
+</div>
+
+<h3>🩺 Arteriyel Kan Basıncı Ölçümü</h3>
+
+<h4>📜 Tarihçe - İndirekt (Noninvaziv) Yöntemler:</h4>
+<table>
+<thead>
+<tr><th>Yıl</th><th>Bilim İnsanı</th><th>Katkısı</th></tr>
+</thead>
+<tbody>
+<tr><td>1628</td><td>W. Harvey</td><td>İnsanda dolaşım sistemi</td></tr>
+<tr><td>1876</td><td>Von Basch</td><td>Sistolik basınç ölçümü</td></tr>
+<tr><td>1876</td><td>E. J. Marey</td><td>Sistolik ve diyastolik basınç ölçümü</td></tr>
+<tr><td>1896</td><td><strong>Riva-Rocci</strong></td><td>Ekstremite çevresine pnömatik bir kafın sarılması</td></tr>
+<tr><td>1897</td><td>Hill ve Barnard</td><td>Palpasyon metodu</td></tr>
+<tr><td><strong>1905</strong></td><td><strong>Korotkoff</strong></td><td><strong>Oskültasyon metodu (steteskop ile sesleri dinleme)</strong></td></tr>
+</tbody>
+</table>
+
+<h4>🔬 Direkt (İnvaziv) Yöntemler:</h4>
+<table>
+<thead>
+<tr><th>Yıl</th><th>Bilim İnsanı</th><th>Katkısı</th></tr>
+</thead>
+<tbody>
+<tr><td>1733</td><td>R. S. Hales</td><td>İlk invaziv kan basıncı monitörizasyonu</td></tr>
+<tr><td>1856</td><td>Faivre</td><td>İnsanda kan basıncı ölçülmesi</td></tr>
+<tr><td>1947</td><td>Lamberd-Wood</td><td>Direkt arter basıncının ölçülmesi</td></tr>
+<tr><td>1961</td><td>Barr</td><td>"İğne üzerinde kateter" tanımı</td></tr>
+</tbody>
+</table>
+
+<div class="bilgi-kutu">
+<h4>🎯 Sfigmomanometre İle Ölçüm Mantığı (Korotkoff Sesleri):</h4>
+<ol>
+<li><strong>Manşon basıncı > 120 mmHg (sistolik üzerinde):</strong> Akım yok, ses duyulmaz</li>
+<li><strong>Manşon basıncı 80-120 mmHg arası:</strong> Ses duyulur (<em>Korotkoff sesleri</em>). Ses duyulduğu ilk an → SİSTOLİK, kesildiği an → DİYASTOLİK</li>
+<li><strong>Manşon basıncı < 80 mmHg:</strong> Akım sürekli, ses yeniden duyulmaz</li>
+</ol>
+</div>
+
+<h4>📏 Kol Çevresine Göre Manşon Genişlikleri:</h4>
+<table>
+<thead>
+<tr><th>Yaş Grubu</th><th>Kol Çevresi (cm)</th><th>Manşon Genişliği (cm)</th></tr>
+</thead>
+<tbody>
+<tr><td>Yeni doğan</td><td>6-11</td><td>2.5×5</td></tr>
+<tr><td>Bebek</td><td>10-19</td><td>6×12</td></tr>
+<tr><td>Çocuk</td><td>18-26</td><td>9×18</td></tr>
+<tr><td>Yetişkin</td><td>25-35</td><td>12×23</td></tr>
+<tr><td>Yetişkin (iri)</td><td>33-47</td><td>15×33</td></tr>
+<tr><td>Bacak için</td><td>46-66</td><td>18×36</td></tr>
+</tbody>
+</table>
+<p><em>Kural: Bacak manşonu = Kol manşonu + 3 cm</em></p>
+
+<h3>📊 Normal Kan Basıncı Değerleri</h3>
+
+<div class="tanım">
+<h4>Erişkinde Normal Değerler:</h4>
+<ul>
+<li><strong>Sistolik basınç:</strong> 100-145 mmHg</li>
+<li><strong>Diyastolik basınç:</strong> 60-90 mmHg</li>
+</ul>
+</div>
+
+<div class="onemli">
+<h4>⚠️ Kan Basıncını Etkileyen Faktörler:</h4>
+<ul>
+<li><strong>Efor, heyecan, sinirlilik:</strong> Kan basıncını birkaç dakika yükseltir</li>
+<li><strong>Sağ kol vs. Sol kol:</strong> Sağ kolda 5-10 mmHg daha fazladır</li>
+<li><strong>Alt ekstremite vs. Üst ekstremite:</strong> Alt ekstremitede 20-50 mmHg daha fazladır</li>
+<li><strong>Pozisyon:</strong> Vertikal durumda yatar duruma göre basınç daha yüksektir</li>
+<li><strong>Uyku:</strong> Sistolik basınç 20-50 mmHg düşer (periferik vazodilatasyon nedeniyle)</li>
+</ul>
+<p>Kan basıncı <strong>birkaç kez ölçülerek</strong> saptanmalıdır!</p>
+</div>
+
+<h3>⚖️ Hidrostatik Basınç</h3>
+
+<div class="tanım">
+<h4>Hidrostatik Basınç Nedir?</h4>
+<p>Hidrostatik basınç, <strong>kanın ağırlığı nedeniyle ortaya çıkan basınçtır.</strong></p>
+<p><strong>Önemli Kural: 13.6 mm mesafede basınç 1 mmHg yükselir.</strong></p>
+</div>
+
+<h3>🔵 Venöz Sistem</h3>
+
+<div class="bilgi-kutu">
+<h4>🎯 Venöz Sistemin 3 Ana Fonksiyonu:</h4>
+<ol>
+<li><strong>Dokulardan kalbe kan dönüşü</strong></li>
+<li><strong>Kan deposu</strong> (%64'ü venlerde!)</li>
+<li><strong>Kalp debisinin düzenlenmesi</strong></li>
+</ol>
+</div>
+
+<h4>Venöz Direnç:</h4>
+<p>Büyük venler genişledikleri zaman <strong>hemen hemen hiç direnç yoktur</strong>. Ancak büyük venler göğüs boşluğuna girişlerinde birçok noktada etraftaki dokular veya basınçlar tarafından sıkıştırılır. Bu nedenlerle büyük venler genellikle kan akımına önemli ölçüde direnç gösterirler. Böylece <strong>periferik venlerdeki basınç sağ atriyum basıncından 4-7 mmHg daha yüksektir.</strong></p>
+
+<h4>🤰 İntraabdominal Basıncı Artıran Durumlar:</h4>
+<ul>
+<li>Normal: 6 mmHg</li>
+<li>Gebelik: 15-30 mmHg</li>
+<li>Batın içi kitle: 15-30 mmHg</li>
+</ul>
+
+<h3>💪 Venöz Pompa (Kas Pompası)</h3>
+
+<div class="bilgi-kutu">
+<h4>Nasıl Çalışır?</h4>
+<p>Ven kapakları, kan akımının sadece <strong>kalbe doğru</strong> olmasını sağlar. İskelet kasları kasıldığında venleri sıkıştırır ve kan kalbe doğru itilir.</p>
+<ul>
+<li>Kas kasılır → Venin altındaki kapak kapanır, üstündeki açılır → Kan yukarı çıkar</li>
+<li>Kas gevşer → Üstteki kapak kapanır, geri akış önlenir</li>
+</ul>
+<p><strong>Alt ekstremitede kapak açıkken basınç ~25 mmHg, kas kasılınca 90 mmHg'ye ulaşır.</strong></p>
+</div>
+
+<h3>🔬 Kapiller Dolaşım ve Mikrodolaşım</h3>
+
+<div class="tanım">
+<h4>Mikrodolaşım Nedir?</h4>
+<p>Kan ve intersititisyel sıvı arasında maddelerin değişiminin gerçekleştiği bölümdür. Kapiller yatağı içerir.</p>
+</div>
+
+<h4>Mikrodolaşımın Yapısı:</h4>
+<ul>
+<li><strong>Arteriol</strong> → Düz kas lifleri içerir</li>
+<li><strong>Metarteriol</strong> → Geçiş damarı</li>
+<li><strong>Prekapiller sfinkter</strong> → Kapiller girişini kontrol eder (düz kas halkası)</li>
+<li><strong>Kapiller</strong> → Tek katlı endotel, madde değişimi burada olur</li>
+<li><strong>Postkapiller venül</strong> → Kapillerden sonraki küçük ven</li>
+</ul>
+
+<h4>🔄 Vazomosyon Nedir?</h4>
+<div class="tanım">
+<p>Kapillerlerde kan akımının ortalama hızı <strong>yaklaşık 1 mm/sn</strong> kadardır, fakat kısa süre içinde bazı damarlarda saniyede sıfırdan birkaç milimetreye kadar olabilir. Bu aralıklı olaya <strong>metarteriollerin ve prekapiller sfinkterlerin aralıklı kasılması</strong> anlamına gelen <strong>vazomosyon</strong> adı verilir.</p>
+</div>
+
+<h3>🔄 Kapiller Endotel: Aktif ve Pasif Roller</h3>
+
+<h4>Aktif Rol - Salgıladığı Maddeler:</h4>
+<div class="info-cards">
+<div class="info-card card-green">
+<strong>Prostasiklin</strong>
+Vazodilatör
+</div>
+<div class="info-card card-blue">
+<strong>Nitrik Oksit (NO)</strong>
+Güçlü vazodilatör
+</div>
+<div class="info-card card-pink">
+<strong>Endotelin</strong>
+Güçlü vazokonstrüktör
+</div>
+</div>
+
+<h4>Pasif Rol - Madde Değişimi Yolları:</h4>
+<ol>
+<li><strong>Difüzyon</strong> - En yaygın yol</li>
+<li><strong>Filtrasyon</strong> - Basınç farkıyla</li>
+<li><strong>Pinositoz</strong> - Hücre içine alma</li>
+</ol>
+
+<div class="bilgi-kutu">
+<h4>📏 Kapiller Por-Yarık Genişliği: 6-7 nanometre</h4>
+<p><strong>Yağda eriyen maddeler (lipit tabakadan geçer):</strong> Oksijen, karbondioksit, alkol, azot</p>
+<p><strong>Suda eriyen maddeler (protein kanallarından geçer):</strong> Su, sodyum iyonu, klor iyonu, glikoz</p>
+</div>
+
+<h3>💧 Kapiller Membrandan Sıvı Geçişi</h3>
+
+<div class="tanım">
+<h4>Starling Kuvvetleri:</h4>
+<ul>
+<li><strong>P<sub>k</sub>:</strong> Kapiller basınç (sıvıyı dışarı iter)</li>
+<li><strong>π<sub>p</sub>:</strong> Plazma kolloid osmotik basınç (sıvıyı içeri çeker)</li>
+<li><strong>P<sub>if</sub>:</strong> İnterstisyel sıvı basıncı</li>
+<li><strong>π<sub>if</sub>:</strong> İnterstisyel sıvı kolloid osmotik basınç</li>
+</ul>
+</div>
+
+<div class="formul">
+<strong>Net Filtrasyon Basıncı:</strong><br>
+NFB = (P<sub>k</sub> + π<sub>if</sub>) − (π<sub>p</sub> + P<sub>if</sub>)
+</div>
+
+<h4>🧮 Örnek Hesaplama:</h4>
+<table>
+<thead>
+<tr><th>Parametre</th><th>Arteriyel Uç (mmHg)</th><th>Venöz Uç (mmHg)</th></tr>
+</thead>
+<tbody>
+<tr><td>P<sub>k</sub> (Kapiller basınç)</td><td>35</td><td>10</td></tr>
+<tr><td>π<sub>p</sub> (Plazma kolloid)</td><td>28</td><td>28</td></tr>
+<tr><td>P<sub>if</sub> (İnterstisyel basınç)</td><td>-3</td><td>-3</td></tr>
+<tr><td>π<sub>if</sub> (İnt. kolloid osmotik)</td><td>8</td><td>8</td></tr>
+<tr><td><strong>Net Filtrasyon Basıncı</strong></td><td><strong>+18 mmHg (FİLTRASYON)</strong></td><td><strong>−7 mmHg (REABSORBSİYON)</strong></td></tr>
+</tbody>
+</table>
+
+<div class="onemli">
+<h4>🎯 Sonuç:</h4>
+<p>Kapillerin <strong>arteriyel ucunda sıvı dışarı çıkar</strong> (filtrasyon), <strong>venöz ucunda içeri girer</strong> (reabsorbsiyon). Çıkan fazla sıvı lenfatik sisteme geçer.</p>
+</div>
+
+<h3>🌊 Lenfatik Sistem</h3>
+
+<div class="tanım">
+<h4>Lenf Nedir?</h4>
+<p>Lenf, <strong>interstisyel sıvıdan oluşarak</strong> lenfatikler içinde akan sıvıdır. İçerdiği maddeler:</p>
+<ul>
+<li>Proteinler</li>
+<li>Yağlar (Gastrointestinal Sistem - GIS'den)</li>
+<li>Bakteriler</li>
+</ul>
+</div>
+
+<h4>Lenfatik Sistemin Organizasyonu:</h4>
+<div class="akis-diyagrami">
+<div class="akis-kutusu">LENFATİK KAPİLLER</div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">LENFATİK DAMARLAR</div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">LENFATİK KANAL</div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">TOPLAYICI KANAL</div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">• Torasik kanal (Sol int. juguler ven + Subklavian ven)<br>• Sağ lenf kanalı (Sağ int. juguler ven + Subklavian ven)</div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">VENÖZ SİSTEM</div>
+</div>
+
+<h4>⏱️ Lenf Akım Hızı:</h4>
+<div class="info-cards">
+<div class="info-card card-blue">
+<strong>100 ml/saat</strong>
+Torasik kanal
+</div>
+<div class="info-card card-green">
+<strong>20 ml/saat</strong>
+Sağ lenf kanalı
+</div>
+<div class="info-card card-pink">
+<strong>120 ml/saat</strong>
+Toplam
+</div>
+<div class="info-card card-orange">
+<strong>2-3 L/gün</strong>
+Günlük toplam
+</div>
+</div>
+
+<h4>⬆️ Lenf Akım Hızını ARTIRAN Faktörler:</h4>
+<ul>
+<li>⬆ Kapiller basıncın artması</li>
+<li>⬇ Plazma kolloid osmotik basıncın azalması</li>
+<li>⬆ İnterstisyel sıvı proteininin artması</li>
+<li>⬆ Kapiller permeabilitesinin artması</li>
+</ul>
+
+<h4>💪 Lenf Akımını Sağlayan Mekanizmalar:</h4>
+<ol>
+<li><strong>Lenf damarları duvarındaki düz kasın</strong> sıvı ile gerilmesi sonucunda spontan olarak kasılması</li>
+<li><strong>Lenf damarlarının sıkışması:</strong>
+<ul>
+<li>Çevredeki vücut kaslarının kasılması</li>
+<li>Arteriyel pulsasyonlar</li>
+</ul>
+</li>
+</ol>
+
+</section>
+
+<!-- DOLAŞIM TESTİ -->
+<div class="quiz-container" id="test1">
+<h3>📝 BÖLÜM 1 TESTİ: DOLAŞIM SİSTEMİ (20 SORU)</h3>
+
+<div class="skor-panel">
+<h4>🎯 Skorun:</h4>
+<div class="skor-deger"><span id="skor1">0</span> / 20</div>
+<div class="progress-bar"><div class="progress-fill" id="progress1"></div></div>
+</div>
+
+<div class="soru" data-test="1">
+<div class="soru-basligi">1. Yetişkin bir bireyde toplam kan miktarı yaklaşık ne kadardır?</div>
+<div class="secenek" data-dogru="false">A) 2-3 litre</div>
+<div class="secenek" data-dogru="true">B) 4-5 litre</div>
+<div class="secenek" data-dogru="false">C) 6-7 litre</div>
+<div class="secenek" data-dogru="false">D) 8-9 litre</div>
+<div class="secenek" data-dogru="false">E) 10 litre</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Yetişkin bir bireyde kan miktarı 4-5 litre olup vücut ağırlığının yaklaşık %8'ini oluşturur.</div>
+</div>
+
+<div class="soru" data-test="1">
+<div class="soru-basligi">2. Kanın yaklaşık olarak yüzde kaçı venlerde depolanır?</div>
+<div class="secenek" data-dogru="false">A) %13</div>
+<div class="secenek" data-dogru="false">B) %25</div>
+<div class="secenek" data-dogru="false">C) %45</div>
+<div class="secenek" data-dogru="true">D) %64</div>
+<div class="secenek" data-dogru="false">E) %84</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: D</strong> - Sistemik dolaşımdaki kanın %64'ü venler ve venüllerde bulunur. Bu nedenle venler "kan deposu" olarak görev yapar.</div>
+</div>
+
+<div class="soru" data-test="1">
+<div class="soru-basligi">3. Normal bir yetişkinin kalp debisi nedir?</div>
+<div class="secenek" data-dogru="false">A) 2000 ml/dk</div>
+<div class="secenek" data-dogru="false">B) 3500 ml/dk</div>
+<div class="secenek" data-dogru="true">C) 5000 ml/dk</div>
+<div class="secenek" data-dogru="false">D) 7000 ml/dk</div>
+<div class="secenek" data-dogru="false">E) 10000 ml/dk</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - Normal kalp debisi 5000 ml/dk'dır. Kalp debisi = Birim zamanda kalp tarafından pompalanan kan miktarı.</div>
+</div>
+
+<div class="soru" data-test="1">
+<div class="soru-basligi">4. Ortalama arteriyel basıncı hesaplamada kullanılan formül hangisidir?</div>
+<div class="secenek" data-dogru="false">A) OAB = (SB + DB) / 2</div>
+<div class="secenek" data-dogru="true">B) OAB = (2/3 × DB) + (1/3 × SB)</div>
+<div class="secenek" data-dogru="false">C) OAB = (1/3 × DB) + (2/3 × SB)</div>
+<div class="secenek" data-dogru="false">D) OAB = SB − DB</div>
+<div class="secenek" data-dogru="false">E) OAB = SB × DB</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Diyastol süresi sistolden daha uzun olduğu için (0.5 sn vs 0.3 sn), diyastolik basıncın ortalama basınca katkısı daha fazladır. OAB ≈ 100 mmHg.</div>
+</div>
+
+<div class="soru" data-test="1">
+<div class="soru-basligi">5. Normal nabız basıncı yaklaşık kaç mmHg'dir?</div>
+<div class="secenek" data-dogru="false">A) 20 mmHg</div>
+<div class="secenek" data-dogru="true">B) 40 mmHg</div>
+<div class="secenek" data-dogru="false">C) 60 mmHg</div>
+<div class="secenek" data-dogru="false">D) 80 mmHg</div>
+<div class="secenek" data-dogru="false">E) 100 mmHg</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Nabız Basıncı = Sistolik Basınç − Diyastolik Basınç = 120 − 80 = 40 mmHg</div>
+</div>
+
+<div class="soru" data-test="1">
+<div class="soru-basligi">6. Kalp siklusunun toplam süresi ve sistol/diyastol süreleri hangisinde doğru verilmiştir?</div>
+<div class="secenek" data-dogru="false">A) 0.6 sn (0.2 sistol, 0.4 diyastol)</div>
+<div class="secenek" data-dogru="true">B) 0.8 sn (0.3 sistol, 0.5 diyastol)</div>
+<div class="secenek" data-dogru="false">C) 1.0 sn (0.5 sistol, 0.5 diyastol)</div>
+<div class="secenek" data-dogru="false">D) 0.8 sn (0.5 sistol, 0.3 diyastol)</div>
+<div class="secenek" data-dogru="false">E) 1.2 sn (0.4 sistol, 0.8 diyastol)</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Kalp siklusu toplam 0.8 sn'dir. Sistol (kasılma) 0.3 sn, diyastol (gevşeme) 0.5 sn sürer.</div>
+</div>
+
+<div class="soru" data-test="1">
+<div class="soru-basligi">7. Korotkoff seslerini (oskültasyon metodunu) kim keşfetmiştir?</div>
+<div class="secenek" data-dogru="false">A) W. Harvey (1628)</div>
+<div class="secenek" data-dogru="false">B) Riva-Rocci (1896)</div>
+<div class="secenek" data-dogru="true">C) Korotkoff (1905)</div>
+<div class="secenek" data-dogru="false">D) Von Basch (1876)</div>
+<div class="secenek" data-dogru="false">E) E. J. Marey (1876)</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - Korotkoff 1905'te oskültasyon metodunu geliştirmiştir. Steteskop ile arter üzerinden duyulan seslerle basınç ölçülür.</div>
+</div>
+
+<div class="soru" data-test="1">
+<div class="soru-basligi">8. Erişkinde normal sistolik kan basıncı aralığı nedir?</div>
+<div class="secenek" data-dogru="false">A) 80-100 mmHg</div>
+<div class="secenek" data-dogru="true">B) 100-145 mmHg</div>
+<div class="secenek" data-dogru="false">C) 140-160 mmHg</div>
+<div class="secenek" data-dogru="false">D) 60-90 mmHg</div>
+<div class="secenek" data-dogru="false">E) 150-180 mmHg</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Erişkinde sistolik basınç 100-145 mmHg, diyastolik basınç ise 60-90 mmHg arasındadır.</div>
+</div>
+
+<div class="soru" data-test="1">
+<div class="soru-basligi">9. Hidrostatik basınç hakkında hangisi doğrudur?</div>
+<div class="secenek" data-dogru="false">A) Kan akımının hızı nedeniyle ortaya çıkar</div>
+<div class="secenek" data-dogru="true">B) Kanın ağırlığı nedeniyle ortaya çıkar; 13.6 mm mesafede 1 mmHg yükselir</div>
+<div class="secenek" data-dogru="false">C) Sadece kapillerde görülür</div>
+<div class="secenek" data-dogru="false">D) Kan viskozitesine bağlıdır</div>
+<div class="secenek" data-dogru="false">E) Venöz sistemde yoktur</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Hidrostatik basınç kanın ağırlığından kaynaklanır ve 13.6 mm yükseklikte 1 mmHg artar. Bu nedenle alt ekstremitelerde basınç daha yüksektir.</div>
+</div>
+
+<div class="soru" data-test="1">
+<div class="soru-basligi">10. Pulmoner arter basıncı yaklaşık kaç mmHg'dir?</div>
+<div class="secenek" data-dogru="false">A) 120/80 mmHg</div>
+<div class="secenek" data-dogru="true">B) 25/10 mmHg</div>
+<div class="secenek" data-dogru="false">C) 90/60 mmHg</div>
+<div class="secenek" data-dogru="false">D) 6/-2 mmHg</div>
+<div class="secenek" data-dogru="false">E) 150/100 mmHg</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Pulmoner arter basıncı sistolik 25, diyastolik 10 mmHg'dir. Ortalama 15 mmHg'dir. Pulmoner basınçlar sistemik basınçlardan çok düşüktür.</div>
+</div>
+
+<div class="soru" data-test="1">
+<div class="soru-basligi">11. Vazomosyon nedir?</div>
+<div class="secenek" data-dogru="false">A) Arterlerin genişlemesi</div>
+<div class="secenek" data-dogru="false">B) Kalbin ritmik kasılması</div>
+<div class="secenek" data-dogru="true">C) Metarteriol ve prekapiller sfinkterlerin aralıklı kasılması</div>
+<div class="secenek" data-dogru="false">D) Venöz pompa mekanizması</div>
+<div class="secenek" data-dogru="false">E) Lenf akımı</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - Vazomosyon, kapiller kan akımının aralıklı olmasına neden olan metarteriol ve prekapiller sfinkterlerin periyodik kasılmasıdır.</div>
+</div>
+
+<div class="soru" data-test="1">
+<div class="soru-basligi">12. Aşağıdakilerden hangisi endotel hücresinden salgılanan vazoaktif maddelerden DEĞİLDİR?</div>
+<div class="secenek" data-dogru="false">A) Prostasiklin</div>
+<div class="secenek" data-dogru="false">B) Nitrik oksit (NO)</div>
+<div class="secenek" data-dogru="false">C) Endotelin</div>
+<div class="secenek" data-dogru="true">D) Asetilkolin</div>
+<div class="secenek" data-dogru="false">E) Hepsi salgılanır</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: D</strong> - Asetilkolin bir nörotransmitterdir; endotelden salgılanmaz. Endotelden prostasiklin, NO ve endotelin salgılanır.</div>
+</div>
+
+<div class="soru" data-test="1">
+<div class="soru-basligi">13. Kapiller por-yarık genişliği kaç nanometredir?</div>
+<div class="secenek" data-dogru="false">A) 1-2 nm</div>
+<div class="secenek" data-dogru="false">B) 3-4 nm</div>
+<div class="secenek" data-dogru="true">C) 6-7 nm</div>
+<div class="secenek" data-dogru="false">D) 10-12 nm</div>
+<div class="secenek" data-dogru="false">E) 15-20 nm</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - Kapiller endoteldeki por genişliği 6-7 nm'dir. Bu genişlik küçük su çözünür molekülleri geçirirken plazma proteinlerini tutar.</div>
+</div>
+
+<div class="soru" data-test="1">
+<div class="soru-basligi">14. Net filtrasyon basıncı formülü hangisidir?</div>
+<div class="secenek" data-dogru="true">A) NFB = (P<sub>k</sub> + π<sub>if</sub>) − (π<sub>p</sub> + P<sub>if</sub>)</div>
+<div class="secenek" data-dogru="false">B) NFB = (P<sub>k</sub> − π<sub>if</sub>) + (π<sub>p</sub> + P<sub>if</sub>)</div>
+<div class="secenek" data-dogru="false">C) NFB = P<sub>k</sub> − π<sub>p</sub></div>
+<div class="secenek" data-dogru="false">D) NFB = (P<sub>k</sub> × π<sub>p</sub>) / P<sub>if</sub></div>
+<div class="secenek" data-dogru="false">E) NFB = P<sub>if</sub> + π<sub>if</sub></div>
+<div class="aciklama">✅ <strong>Doğru Cevap: A</strong> - Starling kuvvetlerinin net sonucu: Kapiller basınç ve interstisyel kolloid osmotik basınç sıvıyı dışarı iter, plazma kolloid osmotik ve interstisyel basınç içeri çeker.</div>
+</div>
+
+<div class="soru" data-test="1">
+<div class="soru-basligi">15. Kapillerin arteriyel ucunda net filtrasyon basıncı +18 mmHg iken venöz ucunda ne olur?</div>
+<div class="secenek" data-dogru="false">A) +18 mmHg (filtrasyon devam eder)</div>
+<div class="secenek" data-dogru="false">B) 0 mmHg (denge)</div>
+<div class="secenek" data-dogru="true">C) −7 mmHg (reabsorbsiyon olur)</div>
+<div class="secenek" data-dogru="false">D) +7 mmHg</div>
+<div class="secenek" data-dogru="false">E) −18 mmHg</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - Venöz uçta kapiller basınç düşer (35 → 10 mmHg), sonuçta net basınç −7 mmHg olur ve sıvı kapiler içine geri emilir (reabsorbsiyon).</div>
+</div>
+
+<div class="soru" data-test="1">
+<div class="soru-basligi">16. Günlük toplam lenf akımı yaklaşık ne kadardır?</div>
+<div class="secenek" data-dogru="false">A) 500 ml</div>
+<div class="secenek" data-dogru="false">B) 1 L</div>
+<div class="secenek" data-dogru="true">C) 2-3 L</div>
+<div class="secenek" data-dogru="false">D) 5 L</div>
+<div class="secenek" data-dogru="false">E) 10 L</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - Lenf akımı 120 ml/saat ≈ 2-3 litre/gün. Torasik kanaldan 100 ml/saat, sağ lenf kanalından 20 ml/saat akar.</div>
+</div>
+
+<div class="soru" data-test="1">
+<div class="soru-basligi">17. Aşağıdakilerden hangisi venöz pompanın çalışma mekanizmasını açıklar?</div>
+<div class="secenek" data-dogru="false">A) Kalp kasının kasılması</div>
+<div class="secenek" data-dogru="true">B) İskelet kaslarının venleri sıkıştırması ve ven kapaklarının geri akışı önlemesi</div>
+<div class="secenek" data-dogru="false">C) Arteriyel pulsasyonun doğrudan etkisi</div>
+<div class="secenek" data-dogru="false">D) Solunumun etkisi</div>
+<div class="secenek" data-dogru="false">E) Sempatik sinir sisteminin etkisi</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Venöz pompa, iskelet kaslarının kasılarak venleri sıkıştırmasıyla çalışır. Ven kapakları sadece kalbe doğru akıma izin verir.</div>
+</div>
+
+<div class="soru" data-test="1">
+<div class="soru-basligi">18. Sağ kolda kan basıncı sol kola göre genellikle nasıl olur?</div>
+<div class="secenek" data-dogru="false">A) Aynıdır</div>
+<div class="secenek" data-dogru="true">B) 5-10 mmHg daha yüksektir</div>
+<div class="secenek" data-dogru="false">C) 5-10 mmHg daha düşüktür</div>
+<div class="secenek" data-dogru="false">D) 20-30 mmHg daha yüksektir</div>
+<div class="secenek" data-dogru="false">E) 40-50 mmHg daha yüksektir</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Anatomik nedenlerle sağ kolda kan basıncı sol kola göre 5-10 mmHg daha yüksektir.</div>
+</div>
+
+<div class="soru" data-test="1">
+<div class="soru-basligi">19. Aşağıdakilerden hangisi lenf akım hızını artıran faktörlerden biri DEĞİLDİR?</div>
+<div class="secenek" data-dogru="false">A) Kapiller basıncın artması</div>
+<div class="secenek" data-dogru="true">B) Plazma kolloid osmotik basıncın artması</div>
+<div class="secenek" data-dogru="false">C) İnterstisyel sıvı proteininin artması</div>
+<div class="secenek" data-dogru="false">D) Kapiller permeabilitesinin artması</div>
+<div class="secenek" data-dogru="false">E) Hepsi lenf akımını artırır</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Plazma kolloid osmotik basıncın AZALMASI lenf akımını artırır (basınç artarsa sıvı intersfisyuma çıkmaz). Diğerleri artışla lenf akımını artırır.</div>
+</div>
+
+<div class="soru" data-test="1">
+<div class="soru-basligi">20. Büyük venler göğüs boşluğuna girerken etraftaki dokular tarafından sıkıştırıldığı için periferik venlerdeki basınç sağ atriyumdan yaklaşık kaç mmHg daha yüksektir?</div>
+<div class="secenek" data-dogru="false">A) 1-2 mmHg</div>
+<div class="secenek" data-dogru="true">B) 4-7 mmHg</div>
+<div class="secenek" data-dogru="false">C) 10-15 mmHg</div>
+<div class="secenek" data-dogru="false">D) 20-25 mmHg</div>
+<div class="secenek" data-dogru="false">E) 30-40 mmHg</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Periferik venlerdeki basınç, sağ atriyum basıncından 4-7 mmHg daha yüksektir. Bu basınç farkı venöz dönüşü sağlar.</div>
+</div>
+
+<button class="btn-reset" onclick="resetQuiz(1)">🔄 Testi Sıfırla</button>
+</div>
+
+<!-- ============================== -->
+<!-- BÖLÜM 2: FİZYOLOJİYE GİRİŞ -->
+<!-- ============================== -->
+<section class="konu" id="bolum2">
+<h2>2️⃣ FİZYOLOJİYE GİRİŞ</h2>
+
+<h3>🔬 Fizyoloji Nedir?</h3>
+
+<div class="tanım">
+<h4>Fizyolojinin Tanımı</h4>
+<p>Fizyolojinin amacı, <strong>yaşamın kaynağı, gelişimi, sürdürülmesi ve ilerlemesinden sorumlu fiziksel ve kimyasal faktörleri açıklamaktır.</strong></p>
+<p>İnsan fizyolojisi ise insan vücudunu yaşayabilir kılan tüm özgül mekanizmaları, dolayısıyla <strong>yaşamın mantığını</strong> araştırır.</p>
+</div>
+
+<h3>🌱 Canlı Varlıkların 8 Temel Özelliği</h3>
+<p>Bir nesne veya varlığın canlı olarak tanımlanabilmesi ve fizyolojinin kapsamına girmesi için belirli koşulların olması gerekir:</p>
+
+<table>
+<thead>
+<tr><th>#</th><th>Özellik</th><th>Açıklama</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td><strong>Organizasyon (Otoregülasyon)</strong></td><td>Organizmanın kendi canlılığını kontrol edebilmesi</td></tr>
+<tr><td>2</td><td><strong>İrritabilite (Uyarılabilirlik)</strong></td><td>Çevreden gelen uyaranlara cevap verebilme</td></tr>
+<tr><td>3</td><td><strong>Kontraktilite (Kasılabilirlik)</strong></td><td>Hareket etme yeteneği</td></tr>
+<tr><td>4</td><td><strong>Beslenme</strong></td><td>Sindirme, öğütme, emme ve özümseme yeteneği</td></tr>
+<tr><td>5</td><td><strong>Metabolizma ve Büyüme</strong></td><td>Besinlerdeki potansiyel enerjiyi kimyasal enerjiye dönüştürebilme ve yeni yapılar üretebilme</td></tr>
+<tr><td>6</td><td><strong>Respirasyon (Solunum)</strong></td><td>Besinlerin oksidasyonu için O₂ kullanabilme ve CO₂ atabilme</td></tr>
+<tr><td>7</td><td><strong>Ekskresyon (Boşaltma)</strong></td><td>Metabolizma sonucu oluşan artık ürünleri elimine etme</td></tr>
+<tr><td>8</td><td><strong>Reprodüksiyon (Üreme)</strong></td><td>Kendine benzer canlılar oluşturabilme</td></tr>
+</tbody>
+</table>
+
+<h3>🏗️ İnsan Vücudunun Yapısal Özellikleri</h3>
+
+<p>İnsan vücudu, basitten karmaşığa doğru organize olmuş yapılardan meydana gelir:</p>
+
+<div class="akis-diyagrami">
+<div class="akis-kutusu">ATOMLAR<br><em>Karbon, hidrojen, oksijen, nitrojen, fosfor</em></div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">MOLEKÜLLER VE BİLEŞİKLER</div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">HÜCRELER<br><em>Büyüme, metabolizma, uyarılabilme, çoğalma</em></div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">DOKULAR<br><em>Epitel, bağ, kas, sinir</em></div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">ORGANLAR</div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">SİSTEMLER</div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">ORGANİZMA</div>
+</div>
+
+<div class="bilgi-kutu">
+<h4>🧬 Hücrenin Temel Özellikleri:</h4>
+<ul>
+<li><strong>Enerji üretimi:</strong> Yaşam için gerekli enerjiyi sağlar</li>
+<li><strong>Çoğalma:</strong> Bölünebilme yeteneği</li>
+<li><strong>Hücre membranı:</strong> Sınırları belirler</li>
+<li><strong>Sitoplazma ve organeller:</strong> İşlevsel yapılar</li>
+<li><strong>Nükleus:</strong> Genetik bilgi merkezi</li>
+</ul>
+</div>
+
+<h3>⚖️ HOMEOSTAZİS - Hayati Denge</h3>
+
+<div class="tanım">
+<h4>Homeostazis Nedir?</h4>
+<p><strong>Homeostazis, vücudun iç ortamının olabildiğince sabit tutulmasıdır.</strong></p>
+<p>Vücutta gelişen tüm olaylar homeostazisin korunmasına yöneliktir.</p>
+</div>
+
+<h4>🎯 Homeostazise Katılan Adaptif Mekanizmalar:</h4>
+<div class="info-cards">
+<div class="info-card card-pink">
+<strong>Kan Basıncı</strong>
+Sabit tutulur
+</div>
+<div class="info-card card-orange">
+<strong>Vücut Sıcaklığı</strong>
+~36.5 °C
+</div>
+<div class="info-card card-blue">
+<strong>Solunum Hızı</strong>
+~12/dk
+</div>
+<div class="info-card card-green">
+<strong>Kalp Hızı</strong>
+~72/dk
+</div>
+</div>
+
+<h4>🏭 Homeostaziste Rol Oynayan Organ ve Sistemler:</h4>
+<ul>
+<li><strong>Böbrekler:</strong> Sıvı-elektrolit dengesi, asit-baz dengesi</li>
+<li><strong>Akciğerler:</strong> Gaz alışverişi, asit-baz dengesi</li>
+<li><strong>Kalp, kan damarları, kan:</strong> Dolaşım</li>
+<li><strong>Sindirim sistemi:</strong> Beslenme</li>
+</ul>
+
+<h3>🔄 Feedback (Geri Bildirim) Mekanizmaları</h3>
+
+<div class="bilgi-kutu">
+<h4>📌 Feedback Tanımı:</h4>
+<p>Homeostazisin düzenlenmesi, sinir sistemi ve hormonal sistemin direkt veya indirekt kontrolü altındaki birçok doku ve organda gelişen <strong>koordineli feedback aktivite</strong> ile gerçekleştirilir.</p>
+</div>
+
+<h4>İki Tip Feedback:</h4>
+
+<div class="info-cards">
+<div class="info-card card-pink">
+<strong>🔴 Pozitif Feedback</strong>
+Başlangıçtaki uyaran ya da koşul <em>güçlendirilir</em>.<br>
+<strong>Örnekler:</strong><br>
+• Doğum sırasında oksitosin<br>
+• Kan pıhtılaşması<br>
+• Aksiyon potansiyeli
+</div>
+<div class="info-card card-green">
+<strong>🟢 Negatif Feedback</strong>
+Başlangıçtaki uyaranın ya da koşulun <em>aksi yönünde</em> bir yanıt uyandırır.<br>
+<strong>Örnekler:</strong><br>
+• Kan basıncı düzenlenmesi<br>
+• Vücut sıcaklığı<br>
+• Kan glikozu (insulin)
+</div>
+</div>
+
+<div class="onemli">
+<h4>⚠️ Önemli Not:</h4>
+<p>Homeostazisin korunmasında <strong>negatif feedback</strong> mekanizmaları baskın rol oynar. Pozitif feedback ise özel durumlarda (doğum, pıhtılaşma vb.) devreye girer.</p>
+</div>
+
+<h3>💧 Vücut Sıvıları</h3>
+
+<p>Vücut sıvılarının sabit bir hacimde ve bileşimde tutulması homeostazis için çok önemlidir. Görevleri:</p>
+<ul>
+<li>Hücrenin ihtiyacı olan maddeleri hücreye taşımak</li>
+<li>Metabolik atıkları hücreden uzaklaştırmak</li>
+<li>Vücut sıcaklığını dengede tutmak</li>
+<li>Bazı organları dış etkenlerden korumak</li>
+</ul>
+
+<h4>🧪 Vücut Sıvılarının Bileşimi:</h4>
+
+<div class="formul">
+Vücut Sıvıları = SU + Çözünmüş Maddeler (Elektrolitler)
+</div>
+
+<div class="tanım">
+<h4>Elektrolitler Nedir?</h4>
+<p>Eriyik içinde tuz çözeltileri şeklindedir ve sinirsel iletiler için gerekli elektriksel özelliğe sahiptir. Bu tuzların iyonize olmaları ile elektriksel yük taşıyan iyonlar oluşur.</p>
+<ul>
+<li><strong>Katyon:</strong> (+) elektrik yükü taşıyan (Na⁺, K⁺, Ca²⁺)</li>
+<li><strong>Anyon:</strong> (−) elektrik yükü taşıyan (Cl⁻, HCO₃⁻)</li>
+</ul>
+</div>
+
+<h3>💧 Suyun Vücuttaki Dağılımı</h3>
+
+<div class="bilgi-kutu">
+<h4>🌊 Su - Hayatın Temeli:</h4>
+<p>Su, canlılarda en çok bulunan moleküler maddedir ve insan vücudunda <strong>total vücut ağırlığının yaklaşık %60'ını</strong> oluşturur.</p>
+<p><strong>70 kg'lık erişkin bir insanda ≈ 42 litre su bulunur.</strong></p>
+</div>
+
+<h4>👥 Yaş ve Cinsiyete Göre Su Oranı:</h4>
+<table>
+<thead>
+<tr><th>Grup</th><th>Su Oranı</th><th>Açıklama</th></tr>
+</thead>
+<tbody>
+<tr><td>Yeni doğan / Ödemli hasta</td><td><strong>~%80</strong></td><td>Normalden fazla</td></tr>
+<tr><td>Normal erişkin</td><td><strong>~%60</strong></td><td>Referans değer</td></tr>
+<tr><td>Yaşlılar / Kadınlar / Obez kişiler</td><td><strong>~%40</strong></td><td>Normalden az (yağ oranı fazla)</td></tr>
+</tbody>
+</table>
+
+<p><strong>Kural:</strong> Vücutta yağ miktarı arttıkça su oranı azalmaktadır.</p>
+
+<h3>🏠 Vücut Sıvı Kompartmanları</h3>
+
+<div class="formul">
+Total Vücut Sıvısı = 42 L (%60)
+</div>
+
+<div class="diagram-alani">
+<h4>Sıvı Kompartmanları (70 kg erişkin)</h4>
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+<!-- Total vücut -->
+<rect x="50" y="50" width="700" height="300" fill="#ecf0f1" stroke="#2c3e50" stroke-width="3" rx="10"/>
+<text x="400" y="75" text-anchor="middle" fill="#2c3e50" font-size="18" font-weight="bold">Total Vücut Sıvısı: 42 L (%60)</text>
+
+<!-- İntrasellüler -->
+<rect x="80" y="100" width="400" height="220" fill="#3498db" stroke="#2980b9" stroke-width="2" rx="8"/>
+<text x="280" y="140" text-anchor="middle" fill="white" font-size="20" font-weight="bold">İNTRASELLÜLER SIVI</text>
+<text x="280" y="170" text-anchor="middle" fill="white" font-size="16">(Hücre İçi Sıvı)</text>
+<text x="280" y="220" text-anchor="middle" fill="white" font-size="30" font-weight="bold">28 L</text>
+<text x="280" y="260" text-anchor="middle" fill="white" font-size="18">%40</text>
+<text x="280" y="295" text-anchor="middle" fill="white" font-size="13">K⁺ (ana katyon)</text>
+
+<!-- Ekstrasellüler -->
+<rect x="500" y="100" width="220" height="220" fill="#e74c3c" stroke="#c0392b" stroke-width="2" rx="8"/>
+<text x="610" y="130" text-anchor="middle" fill="white" font-size="14" font-weight="bold">EKSTRASELLÜLER</text>
+<text x="610" y="150" text-anchor="middle" fill="white" font-size="14" font-weight="bold">SIVI (%20) - 14 L</text>
+
+<!-- İnterstisyel -->
+<rect x="515" y="170" width="190" height="80" fill="#f39c12" stroke="#d35400" stroke-width="2" rx="5"/>
+<text x="610" y="195" text-anchor="middle" fill="white" font-size="12" font-weight="bold">İnterstisyel Sıvı</text>
+<text x="610" y="215" text-anchor="middle" fill="white" font-size="16" font-weight="bold">10.5 L</text>
+<text x="610" y="235" text-anchor="middle" fill="white" font-size="11">(%15) - Hücreler arası</text>
+
+<!-- İntravasküler -->
+<rect x="515" y="260" width="190" height="50" fill="#8e44ad" stroke="#6c3483" stroke-width="2" rx="5"/>
+<text x="610" y="280" text-anchor="middle" fill="white" font-size="12" font-weight="bold">Plazma (İntravasküler)</text>
+<text x="610" y="300" text-anchor="middle" fill="white" font-size="14" font-weight="bold">3.5 L (%5)</text>
+</svg>
+</div>
+
+<table>
+<thead>
+<tr><th>Kompartman</th><th>Yüzde</th><th>Hacim</th><th>Baskın Katyon</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>İntrasellüler sıvı</strong> (hücre içi)</td><td>%40</td><td>28 L</td><td>K⁺ (Potasyum)</td></tr>
+<tr><td><strong>Ekstrasellüler sıvı</strong> (hücre dışı)</td><td>%20</td><td>14 L</td><td>Na⁺ (Sodyum)</td></tr>
+<tr><td>&nbsp;&nbsp;→ İnterstisyel sıvı (hücreler arası)</td><td>%15</td><td>10.5 L</td><td>Na⁺</td></tr>
+<tr><td>&nbsp;&nbsp;→ İntravasküler sıvı (plazma)</td><td>%5</td><td>3.5 L</td><td>Na⁺</td></tr>
+<tr><td><strong>TOPLAM</strong></td><td><strong>%60</strong></td><td><strong>42 L</strong></td><td>-</td></tr>
+</tbody>
+</table>
+
+<h3>🚰 Vücut Sıvı Dengesi</h3>
+
+<div class="bilgi-kutu">
+<h4>📊 Günlük Sıvı Girdisi ve Çıktısı Eşittir: 2300 ml</h4>
+
+<h4 style="margin-top:15px;">💧 SIVI ALIMI (Girdi):</h4>
+<ul>
+<li><strong>Oral yol</strong> (yiyecek + içecek): 2100 ml/gün</li>
+<li><strong>Karbonhidrat oksidasyonu</strong> (metabolik su): 200 ml/gün</li>
+</ul>
+
+<h4 style="margin-top:15px;">💨 SIVI ÇIKIŞI (Çıktı):</h4>
+<ul>
+<li><strong>Gizli sıvı kaybı:</strong>
+<ul>
+<li>Solunum: 350 ml/gün</li>
+<li>Deriden diffüzyon: 350 ml/gün</li>
+</ul>
+</li>
+<li><strong>Terleme:</strong> 100 ml/gün</li>
+<li><strong>Feçes (dışkı):</strong> 100 ml/gün</li>
+<li><strong>İdrar:</strong> 1400 ml/gün</li>
+</ul>
+</div>
+
+<h3>🦠 HÜCRE - Yaşayan En Küçük Birim</h3>
+
+<div class="tanım">
+<h4>Hücre Nedir?</h4>
+<p>Hücre, <strong>vücudun yaşayan en küçük birimidir.</strong></p>
+</div>
+
+<h3>🛡️ Hücre Membranı (Plazma Zarı)</h3>
+
+<h4>Hücre Membranının Görevleri:</h4>
+<ol>
+<li><strong>Sınırları belirler</strong>, homojen değildir</li>
+<li><strong>Sitoplazma ile ekstrasellüler sıvıyı</strong> birbirinden ayırır</li>
+<li><strong>Kimyasal reaksiyonlar</strong> için uygun, geniş bir yüzey hazırlar</li>
+<li><strong>Su ve diğer maddelerin geçişini</strong> düzenler</li>
+</ol>
+
+<h4>📦 Hücre Zarının Yapısı - 3 Temel Bileşen:</h4>
+
+<div class="info-cards">
+<div class="info-card card-blue">
+<strong>%55</strong>
+Proteinler
+</div>
+<div class="info-card card-orange">
+<strong>%42</strong>
+Lipitler
+</div>
+<div class="info-card card-green">
+<strong>%3</strong>
+Karbonhidratlar
+</div>
+</div>
+
+<div class="bilgi-kutu">
+<h4>🧬 Yarı Sıvı-Mozaik Model:</h4>
+<p>Hücreyi sınırlayan zar, <strong>çift katlı lipit tabakadan</strong> oluşan bir yapıdır. Membranda esas olarak <strong>fosfolipidler ve kolesterol</strong> bulunur.</p>
+<ul>
+<li><strong>Fosfolipid moleküllerin hidrofob uçları</strong> (suyu sevmeyen) birbirine bakar</li>
+<li><strong>Hidrofil yüzleri</strong> (suyu seven) hücre iç ve dış yüzüne bakar</li>
+</ul>
+</div>
+
+<h4>🔬 Membran Proteinleri:</h4>
+
+<table>
+<thead>
+<tr><th>Tip</th><th>Konum</th><th>Fonksiyon</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>İntegral (intrensek)</strong></td><td>Membranın içine gömülmüş</td><td>Kanal proteinler, Taşıyıcı proteinler, Enzimler</td></tr>
+<tr><td><strong>Periferal (ekstrensek)</strong></td><td>Sadece bir yüzde</td><td>Enzimler</td></tr>
+</tbody>
+</table>
+
+<h3>🚛 Membran Transport Sistemleri</h3>
+
+<p>Taşınacak maddenin özelliklerine göre transport yolları ikiye ayrılır:</p>
+
+<div class="info-cards">
+<div class="info-card card-blue">
+<strong>🔹 Küçük Moleküller</strong>
+• Basit difüzyon<br>
+• Kolaylaştırılmış difüzyon<br>
+• Aktif transport
+</div>
+<div class="info-card card-pink">
+<strong>🔸 Büyük Moleküller</strong>
+• Endositoz<br>
+• Ekzositoz
+</div>
+</div>
+
+<h3>⚡ PASİF TRANSPORT (Difüzyon)</h3>
+
+<div class="tanım">
+<h4>Pasif Transport Nedir?</h4>
+<p>Enerji harcanmadan, maddelerin <strong>yüksek konsantrasyondan düşük konsantrasyona</strong> doğru kendi kendine geçişidir. Gradyan yönünde geçiş gerçekleşir.</p>
+</div>
+
+<h4>1️⃣ Basit Difüzyon:</h4>
+<p>Maddeler zarı doğrudan aşar veya kanal proteinleri aracılığıyla geçer.</p>
+
+<table>
+<thead>
+<tr><th>Geçiş Yolu</th><th>Geçen Maddeler</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Lipit tabakada eriyerek</strong></td><td>Karbondioksit, Oksijen, Azot, Alkol</td></tr>
+<tr><td><strong>Protein kanallarından</strong></td><td>Su, Sodyum, Potasyum, Klor</td></tr>
+</tbody>
+</table>
+
+<div class="bilgi-kutu">
+<h4>🚪 Protein Kanallarının Özellikleri:</h4>
+<ul>
+<li><strong>Seçici geçirgen</strong> (belirli maddeleri geçirir)</li>
+<li><strong>Kapılarla açılıp kapanır</strong></li>
+<li><strong>Kanalın çapı, şekli ve elektriksel yükü</strong> belirleyicidir</li>
+<li>İki tip kapı vardır:
+<ul>
+<li><strong>Voltaj kapılı</strong> (elektriksel değişimle açılır)</li>
+<li><strong>Ligand kapılı</strong> (kimyasal maddeyle açılır)</li>
+</ul>
+</li>
+</ul>
+</div>
+
+<h4>2️⃣ Kolaylaştırılmış Difüzyon:</h4>
+<p>Taşıyıcı protein (carrier) kullanılır. Madde <strong>düşük → yüksek konsantrasyona geçmez</strong>, hala gradyan yönünde.</p>
+<ul>
+<li><strong>Örnek maddeler:</strong> Glikoz, aminoasitler</li>
+<li><strong>Önemli özellik:</strong> Taşıyıcının <strong>maksimum taşıma kapasitesi</strong> (satürasyon) vardır</li>
+</ul>
+
+<h3>🌊 Osmoz, Osmolarite, Osmolalite</h3>
+
+<div class="tanım">
+<h4>Osmoz Nedir?</h4>
+<p><strong>Seçici geçirgen bir zardan su moleküllerinin, yüksek su konsantrasyonu olan bölgeden düşük su konsantrasyonu olan bölgeye geçişine osmoz denir.</strong></p>
+</div>
+
+<h4>📐 Osmolarite ve Osmolalite Farkı:</h4>
+
+<table>
+<thead>
+<tr><th>Kavram</th><th>Tanım</th><th>Birim</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Osmolalite</strong></td><td>Kilogram su başına çözülmüş madde</td><td>mOsm/kg</td></tr>
+<tr><td><strong>Osmolarite</strong></td><td>Litre su başına çözünmüş madde</td><td>mOsm/L</td></tr>
+</tbody>
+</table>
+
+<div class="onemli">
+<h4>💡 Önemli Değer:</h4>
+<p><strong>Hücre içi sıvısının osmolaritesi: 280 mOsm/litre</strong></p>
+</div>
+
+<h4>💧 Osmotik Basınç:</h4>
+
+<div class="tanım">
+<p><strong>Suyun yarı geçirgen bir zardan geçişini durdurmak için gerekli karşı basınçtır.</strong> Veya: Suyun geçerken zara uyguladığı basınçtır.</p>
+<p><strong>🎯 Kritik Kural:</strong> Bir çözeltide parçacıkların oluşturduğu osmotik basınç, sıvının birim hacmindeki <strong>parçacık KÜTLESİ tarafından değil, parçacık SAYISI</strong> tarafından belirlenir.</p>
+</div>
+
+<div class="bilgi-kutu">
+<h4>🔬 İlginç Bilgi:</h4>
+<p>Eritrosit membranından her iki yöne doğru geçiş yapan su miktarı, saniyede <strong>hücre hacminin yaklaşık 100 katı</strong> kadardır!</p>
+</div>
+
+<h3>⚡ AKTİF TRANSPORT</h3>
+
+<div class="tanım">
+<h4>Aktif Transport Nedir?</h4>
+<p>Maddelerin <strong>enerji harcanarak</strong> (ATP kullanılarak) konsantrasyon gradyanına <strong>TERS</strong> yönde taşınmasıdır (düşük → yüksek konsantrasyon).</p>
+<p>Etkileyen faktörler: Konsantrasyon, Elektriksel gradyan, Basınç</p>
+<p><strong>Taşınan maddeler:</strong> Na, K, Ca, Fe, H, Cl, bazı şekerler, aminoasitler</p>
+</div>
+
+<h4>🔋 Aktif Transportun İki Tipi:</h4>
+
+<div class="info-cards">
+<div class="info-card card-pink">
+<strong>Primer Aktif Transport</strong>
+Doğrudan ATP kullanır<br>
+<em>ATP → ADP + Pi</em><br>
+Örnek: Na⁺-K⁺ ATPaz pompası
+</div>
+<div class="info-card card-blue">
+<strong>Sekonder Aktif Transport</strong>
+Na+ gradyanı kullanır<br>
+(Primer transportla oluşturulan)<br>
+• Birlikte (kotransport)<br>
+• Zıt (kontratransport)
+</div>
+</div>
+
+<h3>💊 Primer Aktif Transport - ATPaz Pompaları</h3>
+
+<table>
+<thead>
+<tr><th>Pompa</th><th>Konum</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Na⁺-K⁺ ATPaz</strong></td><td>Tüm hücrelerde</td></tr>
+<tr><td><strong>Ca²⁺ ATPaz</strong></td><td>Sarkoplazmik retikulum</td></tr>
+<tr><td><strong>H⁺ ATPaz</strong></td><td>Mide hücreleri</td></tr>
+<tr><td><strong>H⁺-K⁺ ATPaz</strong></td><td>Böbrek ve bazı salgı hücre organelleri</td></tr>
+</tbody>
+</table>
+
+<div class="onemli">
+<h4>🔑 SUPER ÖNEMLİ - Na⁺-K⁺ ATPaz Pompası:</h4>
+<p>Vücuttaki bütün hücrelerde bulunan bu pompa, hücre içinde iyon yoğunluğunu sağlamak ve hücre hacmini kontrol etmek için kullanılır.</p>
+<p><strong>🎯 Çalışma Şekli: 3 Na⁺ DIŞARI, 2 K⁺ İÇERİ</strong> (ATP harcanır)</p>
+<p>Bu çalışma 3:2 oranı nedeniyle hücre içi (-) yüklü olur → <strong>Membran potansiyeli oluşur!</strong></p>
+</div>
+
+<h3>🔄 Sekonder Aktif Transport</h3>
+
+<p>Bu transport, primer aktif transport ile oluşturulmuş Na⁺ gradyanını kullanır.</p>
+
+<div class="info-cards">
+<div class="info-card card-green">
+<strong>Birlikte Taşınma (Kotransport)</strong>
+Na + Glukoz<br>
+Na + Aminoasitler
+</div>
+<div class="info-card card-orange">
+<strong>Zıt Taşınma (Kontratransport)</strong>
+Na + Ca (değişim)<br>
+Na + H (değişim)
+</div>
+</div>
+
+<h3>📦 Büyük Moleküllerin Taşınması: Endositoz ve Ekzositoz</h3>
+
+<div class="tanım">
+<h4>Endositoz:</h4>
+<p>Hücre zarından ve porlardan geçemeyecek kadar <strong>büyük moleküllerin hücre İÇİNE taşınmasıdır.</strong></p>
+<ul>
+<li><strong>Fagositoz:</strong> Katı partiküllerin alınması</li>
+<li><strong>Pinositoz:</strong> Sıvı damlacıklarının alınması</li>
+<li><strong>Reseptör aracılı endositoz:</strong> Spesifik moleküllerin alınması</li>
+</ul>
+</div>
+
+<div class="tanım">
+<h4>Ekzositoz:</h4>
+<p>Hücre zarından ve porlardan geçemeyecek kadar <strong>büyük moleküllerin hücre DIŞINA atılmasıdır.</strong></p>
+<p>Örnek: Hormonların, nörotransmitterlerin salınması</p>
+</div>
+
+</section>
+
+<!-- FİZYOLOJİYE GİRİŞ TESTİ -->
+<div class="quiz-container" id="test2">
+<h3>📝 BÖLÜM 2 TESTİ: FİZYOLOJİYE GİRİŞ (20 SORU)</h3>
+
+<div class="skor-panel">
+<h4>🎯 Skorun:</h4>
+<div class="skor-deger"><span id="skor2">0</span> / 20</div>
+<div class="progress-bar"><div class="progress-fill" id="progress2"></div></div>
+</div>
+
+<div class="soru" data-test="2">
+<div class="soru-basligi">1. Homeostazis nedir?</div>
+<div class="secenek" data-dogru="false">A) Hücrelerin bölünmesi</div>
+<div class="secenek" data-dogru="true">B) Vücudun iç ortamının olabildiğince sabit tutulmasıdır</div>
+<div class="secenek" data-dogru="false">C) Kalbin kasılması</div>
+<div class="secenek" data-dogru="false">D) Kan dolaşımının sağlanması</div>
+<div class="secenek" data-dogru="false">E) Hormon salgılanması</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Homeostazis, vücudun iç ortamının (pH, sıcaklık, iyon konsantrasyonları, glikoz vs.) dar sınırlar içinde sabit tutulmasıdır.</div>
+</div>
+
+<div class="soru" data-test="2">
+<div class="soru-basligi">2. Normal bir erişkin insanda total vücut sıvısı yaklaşık ne kadardır?</div>
+<div class="secenek" data-dogru="false">A) 20 L (%30)</div>
+<div class="secenek" data-dogru="false">B) 30 L (%45)</div>
+<div class="secenek" data-dogru="true">C) 42 L (%60)</div>
+<div class="secenek" data-dogru="false">D) 50 L (%70)</div>
+<div class="secenek" data-dogru="false">E) 56 L (%80)</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - 70 kg'lık erişkin bir insanda total vücut sıvısı ≈ 42 L'dir ve vücut ağırlığının %60'ını oluşturur.</div>
+</div>
+
+<div class="soru" data-test="2">
+<div class="soru-basligi">3. İntrasellüler sıvı toplam vücut ağırlığının yüzde kaçını oluşturur?</div>
+<div class="secenek" data-dogru="false">A) %20</div>
+<div class="secenek" data-dogru="false">B) %30</div>
+<div class="secenek" data-dogru="true">C) %40</div>
+<div class="secenek" data-dogru="false">D) %50</div>
+<div class="secenek" data-dogru="false">E) %60</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - İntrasellüler sıvı (hücre içi) vücut ağırlığının %40'ını (≈28 L), ekstrasellüler sıvı ise %20'sini (≈14 L) oluşturur.</div>
+</div>
+
+<div class="soru" data-test="2">
+<div class="soru-basligi">4. Plazma (intravasküler sıvı) vücut ağırlığının yüzde kaçını oluşturur?</div>
+<div class="secenek" data-dogru="true">A) %5</div>
+<div class="secenek" data-dogru="false">B) %10</div>
+<div class="secenek" data-dogru="false">C) %15</div>
+<div class="secenek" data-dogru="false">D) %20</div>
+<div class="secenek" data-dogru="false">E) %40</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: A</strong> - Plazma %5 (≈3.5 L), interstisyel sıvı %15 (≈10.5 L), toplam ekstrasellüler sıvı %20'dir.</div>
+</div>
+
+<div class="soru" data-test="2">
+<div class="soru-basligi">5. Hücre zarı hangi 3 temel bileşenden oluşur?</div>
+<div class="secenek" data-dogru="false">A) Su, yağ, protein</div>
+<div class="secenek" data-dogru="true">B) Protein (%55), Lipit (%42), Karbonhidrat (%3)</div>
+<div class="secenek" data-dogru="false">C) Lipit (%55), Protein (%42), Karbonhidrat (%3)</div>
+<div class="secenek" data-dogru="false">D) Protein (%80), Lipit (%15), Karbonhidrat (%5)</div>
+<div class="secenek" data-dogru="false">E) Nükleik asit, protein, lipit</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Hücre zarı %55 protein, %42 lipit ve %3 karbonhidrat içerir. Proteinlerin oranı en yüksektir.</div>
+</div>
+
+<div class="soru" data-test="2">
+<div class="soru-basligi">6. Hücre membranına gömülü olarak bulunan proteinlere ne ad verilir?</div>
+<div class="secenek" data-dogru="false">A) Periferal proteinler</div>
+<div class="secenek" data-dogru="true">B) İntegral (intrensek) proteinler</div>
+<div class="secenek" data-dogru="false">C) Ekstrensek proteinler</div>
+<div class="secenek" data-dogru="false">D) Kollajen proteinler</div>
+<div class="secenek" data-dogru="false">E) Glikoprotein</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Membranın içine gömülü proteinler intrensek (integral) proteinlerdir. Kanal proteinleri, taşıyıcılar ve enzimler içerir. Sadece bir yüzde olanlar ekstrensek (periferal) proteinlerdir.</div>
+</div>
+
+<div class="soru" data-test="2">
+<div class="soru-basligi">7. Hücrelerdeki Na⁺-K⁺ ATPaz pompası nasıl çalışır?</div>
+<div class="secenek" data-dogru="true">A) 3 Na dışarı, 2 K içeri</div>
+<div class="secenek" data-dogru="false">B) 2 Na dışarı, 3 K içeri</div>
+<div class="secenek" data-dogru="false">C) 3 Na dışarı, 1 K içeri</div>
+<div class="secenek" data-dogru="false">D) 2 Na içeri, 3 K dışarı</div>
+<div class="secenek" data-dogru="false">E) 3 Na içeri, 2 K dışarı</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: A</strong> - Na⁺-K⁺ ATPaz pompası her ATP molekülünde 3 Na⁺ dışarı, 2 K⁺ içeri taşır. Bu nedenle hücre içi elektriksel olarak negatif olur.</div>
+</div>
+
+<div class="soru" data-test="2">
+<div class="soru-basligi">8. Aşağıdaki maddelerden hangisi hücre zarından LİPİT TABAKADA eriyerek geçer?</div>
+<div class="secenek" data-dogru="false">A) Sodyum iyonu</div>
+<div class="secenek" data-dogru="false">B) Potasyum iyonu</div>
+<div class="secenek" data-dogru="false">C) Klor iyonu</div>
+<div class="secenek" data-dogru="true">D) Oksijen</div>
+<div class="secenek" data-dogru="false">E) Su</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: D</strong> - Yağda eriyen maddeler (O₂, CO₂, alkol, azot) lipit tabakadan direkt geçerken, suda eriyenler (su, Na, K, Cl, glikoz) protein kanallarını kullanır.</div>
+</div>
+
+<div class="soru" data-test="2">
+<div class="soru-basligi">9. Osmoz tanımı hangisidir?</div>
+<div class="secenek" data-dogru="false">A) Çözünen maddelerin zardan geçişi</div>
+<div class="secenek" data-dogru="true">B) Suyun, yüksek su konsantrasyonundan düşük su konsantrasyonuna seçici geçirgen zardan geçişi</div>
+<div class="secenek" data-dogru="false">C) Moleküllerin ATP kullanarak geçişi</div>
+<div class="secenek" data-dogru="false">D) Büyük moleküllerin hücreye alınması</div>
+<div class="secenek" data-dogru="false">E) Taşıyıcı protein aracılı geçiş</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Osmoz, su moleküllerinin seçici geçirgen zardan yüksek su konsantrasyonlu bölgeden düşük su konsantrasyonlu bölgeye (yani düşük çözelti → yüksek çözelti) geçişidir.</div>
+</div>
+
+<div class="soru" data-test="2">
+<div class="soru-basligi">10. Hücre içi sıvısının normal osmolaritesi ne kadardır?</div>
+<div class="secenek" data-dogru="false">A) 150 mOsm/L</div>
+<div class="secenek" data-dogru="false">B) 200 mOsm/L</div>
+<div class="secenek" data-dogru="true">C) 280 mOsm/L</div>
+<div class="secenek" data-dogru="false">D) 350 mOsm/L</div>
+<div class="secenek" data-dogru="false">E) 500 mOsm/L</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - Hücre içi sıvısının osmolaritesi 280 mOsm/L'dir. Ekstrasellüler sıvının osmolaritesi de bu değere yakındır (izotoni).</div>
+</div>
+
+<div class="soru" data-test="2">
+<div class="soru-basligi">11. Vücut ağırlığının yüzde kaçı sudur (normal erişkin)?</div>
+<div class="secenek" data-dogru="false">A) %40</div>
+<div class="secenek" data-dogru="false">B) %50</div>
+<div class="secenek" data-dogru="true">C) %60</div>
+<div class="secenek" data-dogru="false">D) %75</div>
+<div class="secenek" data-dogru="false">E) %80</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - Normal erişkin insanda su oranı %60'tır. Yeni doğanlarda %80, yaşlılarda/kadınlarda/obezlerde %40'a düşer.</div>
+</div>
+
+<div class="soru" data-test="2">
+<div class="soru-basligi">12. Günlük normal idrar miktarı yaklaşık ne kadardır?</div>
+<div class="secenek" data-dogru="false">A) 500 ml</div>
+<div class="secenek" data-dogru="false">B) 1000 ml</div>
+<div class="secenek" data-dogru="true">C) 1400 ml</div>
+<div class="secenek" data-dogru="false">D) 2000 ml</div>
+<div class="secenek" data-dogru="false">E) 2500 ml</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - Günlük idrar miktarı 1400 ml/gün. Diğer çıktılar: Solunum 350, deri 350, ter 100, feçes 100 ml. Toplam çıktı 2300 ml.</div>
+</div>
+
+<div class="soru" data-test="2">
+<div class="soru-basligi">13. Aşağıdakilerden hangisi POZİTİF feedback örneğidir?</div>
+<div class="secenek" data-dogru="false">A) Kan basıncının düzenlenmesi</div>
+<div class="secenek" data-dogru="false">B) Vücut sıcaklığının kontrolü</div>
+<div class="secenek" data-dogru="true">C) Doğum sırasında oksitosin salınımı</div>
+<div class="secenek" data-dogru="false">D) Kan glikozunun kontrolü</div>
+<div class="secenek" data-dogru="false">E) Solunum hızının ayarlanması</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - Doğum sırasında oksitosin pozitif feedbacktir: kasılmalar oksitosini artırır, bu da kasılmaları güçlendirir. Çoğu homeostatik mekanizma negatif feedback'tir.</div>
+</div>
+
+<div class="soru" data-test="2">
+<div class="soru-basligi">14. Kolaylaştırılmış difüzyon ile basit difüzyon arasındaki temel fark nedir?</div>
+<div class="secenek" data-dogru="false">A) Kolaylaştırılmış difüzyonda ATP kullanılır</div>
+<div class="secenek" data-dogru="true">B) Kolaylaştırılmış difüzyonda taşıyıcı protein kullanılır ve satürasyon gösterir</div>
+<div class="secenek" data-dogru="false">C) Kolaylaştırılmış difüzyon gradyana ters yönde olur</div>
+<div class="secenek" data-dogru="false">D) Basit difüzyon sadece su için geçerlidir</div>
+<div class="secenek" data-dogru="false">E) Kolaylaştırılmış difüzyon büyük moleküller içindir</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Kolaylaştırılmış difüzyon enerji kullanmaz ama taşıyıcı protein gerekir. Taşıyıcı maksimum kapasiteye ulaşınca satüre olur. Örnek: glikozun hücre içine alınması.</div>
+</div>
+
+<div class="soru" data-test="2">
+<div class="soru-basligi">15. Ekstrasellüler sıvının baskın katyonu aşağıdakilerden hangisidir?</div>
+<div class="secenek" data-dogru="false">A) K⁺ (Potasyum)</div>
+<div class="secenek" data-dogru="true">B) Na⁺ (Sodyum)</div>
+<div class="secenek" data-dogru="false">C) Ca²⁺ (Kalsiyum)</div>
+<div class="secenek" data-dogru="false">D) Mg²⁺ (Magnezyum)</div>
+<div class="secenek" data-dogru="false">E) H⁺ (Hidrojen)</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Ekstrasellüler sıvıda (plazma + interstisyel) baskın katyon Na⁺; intrasellüler sıvıda baskın katyon K⁺'dır. Bu Na-K pompasının çalışmasının sonucudur.</div>
+</div>
+
+<div class="soru" data-test="2">
+<div class="soru-basligi">16. Canlı varlıkların temel özelliklerinden "kontraktilite" ne anlama gelir?</div>
+<div class="secenek" data-dogru="false">A) Uyarılabilme</div>
+<div class="secenek" data-dogru="true">B) Kasılabilme (hareket etme yeteneği)</div>
+<div class="secenek" data-dogru="false">C) Metabolizma</div>
+<div class="secenek" data-dogru="false">D) Üreme</div>
+<div class="secenek" data-dogru="false">E) Beslenme</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Kontraktilite, kasılabilme ve hareket etme yeteneğidir. İrritabilite uyarılabilirliktir. Bu iki kavram karıştırılmamalıdır.</div>
+</div>
+
+<div class="soru" data-test="2">
+<div class="soru-basligi">17. Hücre zarındaki fosfolipid moleküllerinin dizilimi nasıldır?</div>
+<div class="secenek" data-dogru="false">A) Hidrofob uçlar dışa, hidrofil uçlar içe bakar</div>
+<div class="secenek" data-dogru="true">B) Hidrofob uçlar birbirine, hidrofil yüzler hücre iç ve dış yüzüne bakar</div>
+<div class="secenek" data-dogru="false">C) Tüm fosfolipidler aynı yöne bakar</div>
+<div class="secenek" data-dogru="false">D) Tek tabaka halinde dizilmiştir</div>
+<div class="secenek" data-dogru="false">E) Rastgele dizilimlidir</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Fosfolipidler çift tabaka oluşturur. Hidrofob (su sevmeyen) uçlar ortada birbirine bakar, hidrofil (su seven) baş kısımları dış ve iç yüzeye bakar.</div>
+</div>
+
+<div class="soru" data-test="2">
+<div class="soru-basligi">18. Aşağıdakilerden hangisi SEKONDER aktif transporta örnektir?</div>
+<div class="secenek" data-dogru="false">A) Na⁺-K⁺ ATPaz pompası</div>
+<div class="secenek" data-dogru="false">B) Ca²⁺ ATPaz</div>
+<div class="secenek" data-dogru="true">C) Na⁺-Glukoz kotransportu</div>
+<div class="secenek" data-dogru="false">D) Glukozun GLUT kanalından geçişi</div>
+<div class="secenek" data-dogru="false">E) Fagositoz</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - Sekonder aktif transport, Na⁺ gradyanını kullanır. Na⁺-glukoz birlikte taşınması (kotransport) tipik örnektir. Na-K ATPaz ise primer aktif transporttur.</div>
+</div>
+
+<div class="soru" data-test="2">
+<div class="soru-basligi">19. Yeni doğanlarda vücut su oranı yaklaşık ne kadardır?</div>
+<div class="secenek" data-dogru="false">A) %40</div>
+<div class="secenek" data-dogru="false">B) %50</div>
+<div class="secenek" data-dogru="false">C) %60</div>
+<div class="secenek" data-dogru="false">D) %70</div>
+<div class="secenek" data-dogru="true">E) %80</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: E</strong> - Yeni doğanlarda ve ödemli hastalarda su oranı normalden fazla (~%80). Yaş ilerledikçe ve yağ oranı arttıkça su oranı azalır.</div>
+</div>
+
+<div class="soru" data-test="2">
+<div class="soru-basligi">20. Osmotik basınç hakkında aşağıdakilerden hangisi doğrudur?</div>
+<div class="secenek" data-dogru="false">A) Çözeltideki parçacıkların kütlesine bağlıdır</div>
+<div class="secenek" data-dogru="true">B) Çözeltideki parçacıkların sayısına bağlıdır</div>
+<div class="secenek" data-dogru="false">C) Sadece sıcaklığa bağlıdır</div>
+<div class="secenek" data-dogru="false">D) Çözünen maddenin yoğunluğuna bağlıdır</div>
+<div class="secenek" data-dogru="false">E) Çözeltinin rengine bağlıdır</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Osmotik basınç, birim hacimdeki parçacık SAYISINA bağlıdır (kütlesine değil!). Bu nedenle NaCl (iki parçacığa ayrılır) aynı molaritedeki glukozdan iki kat osmotik basınç yapar.</div>
+</div>
+
+<button class="btn-reset" onclick="resetQuiz(2)">🔄 Testi Sıfırla</button>
+</div>
+
+<!-- ============================== -->
+<!-- BÖLÜM 3: SİNİR-KAS FİZYOLOJİSİ -->
+<!-- ============================== -->
+<section class="konu" id="bolum3">
+<h2>3️⃣ SİNİR-KAS FİZYOLOJİSİ</h2>
+
+<h3>🧠 Sinir Sisteminin Organizasyonu</h3>
+
+<div class="diagram-alani">
+<h4>Sinir Sistemi Organizasyon Şeması</h4>
+<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+<!-- Ana başlık -->
+<rect x="300" y="20" width="200" height="50" fill="#c31432" stroke="#240b36" stroke-width="2" rx="10"/>
+<text x="400" y="50" text-anchor="middle" fill="white" font-size="18" font-weight="bold">SİNİR SİSTEMİ</text>
+
+<!-- MSS ve PSS -->
+<rect x="100" y="110" width="260" height="70" fill="#2980b9" stroke="#1a5490" stroke-width="2" rx="8"/>
+<text x="230" y="140" text-anchor="middle" fill="white" font-size="14" font-weight="bold">MERKEZİ SİNİR SİSTEMİ</text>
+<text x="230" y="165" text-anchor="middle" fill="white" font-size="12">(MSS) - Bilgileri işler</text>
+
+<rect x="440" y="110" width="260" height="70" fill="#27ae60" stroke="#1e8449" stroke-width="2" rx="8"/>
+<text x="570" y="140" text-anchor="middle" fill="white" font-size="14" font-weight="bold">PERİFERİK SİNİR SİSTEMİ</text>
+<text x="570" y="165" text-anchor="middle" fill="white" font-size="12">(PSS) - Bilgiyi taşır</text>
+
+<!-- MSS alt -->
+<rect x="100" y="220" width="115" height="50" fill="#8e44ad" stroke="#6c3483" stroke-width="2" rx="6"/>
+<text x="157" y="250" text-anchor="middle" fill="white" font-size="13">Beyin</text>
+
+<rect x="245" y="220" width="115" height="50" fill="#8e44ad" stroke="#6c3483" stroke-width="2" rx="6"/>
+<text x="302" y="250" text-anchor="middle" fill="white" font-size="13">Omurilik</text>
+
+<!-- PSS alt -->
+<rect x="440" y="220" width="125" height="50" fill="#e67e22" stroke="#b9651c" stroke-width="2" rx="6"/>
+<text x="502" y="245" text-anchor="middle" fill="white" font-size="12" font-weight="bold">Somatik SS</text>
+<text x="502" y="262" text-anchor="middle" fill="white" font-size="10">(İskelet kası)</text>
+
+<rect x="575" y="220" width="125" height="50" fill="#e67e22" stroke="#b9651c" stroke-width="2" rx="6"/>
+<text x="637" y="245" text-anchor="middle" fill="white" font-size="12" font-weight="bold">Otonom SS</text>
+<text x="637" y="262" text-anchor="middle" fill="white" font-size="10">(Düz kas, bez)</text>
+
+<!-- Otonom alt -->
+<rect x="440" y="330" width="125" height="55" fill="#e74c3c" stroke="#c0392b" stroke-width="2" rx="6"/>
+<text x="502" y="355" text-anchor="middle" fill="white" font-size="12" font-weight="bold">Sempatik</text>
+<text x="502" y="372" text-anchor="middle" fill="white" font-size="10">"Savaş / Kaç"</text>
+
+<rect x="575" y="330" width="125" height="55" fill="#3498db" stroke="#2874a6" stroke-width="2" rx="6"/>
+<text x="637" y="355" text-anchor="middle" fill="white" font-size="12" font-weight="bold">Parasempatik</text>
+<text x="637" y="372" text-anchor="middle" fill="white" font-size="10">"Dinlen / Sindir"</text>
+
+<!-- Çizgiler -->
+<line x1="400" y1="70" x2="230" y2="110" stroke="#2c3e50" stroke-width="2"/>
+<line x1="400" y1="70" x2="570" y2="110" stroke="#2c3e50" stroke-width="2"/>
+<line x1="230" y1="180" x2="157" y2="220" stroke="#2c3e50" stroke-width="2"/>
+<line x1="230" y1="180" x2="302" y2="220" stroke="#2c3e50" stroke-width="2"/>
+<line x1="570" y1="180" x2="502" y2="220" stroke="#2c3e50" stroke-width="2"/>
+<line x1="570" y1="180" x2="637" y2="220" stroke="#2c3e50" stroke-width="2"/>
+<line x1="637" y1="270" x2="502" y2="330" stroke="#2c3e50" stroke-width="2"/>
+<line x1="637" y1="270" x2="637" y2="330" stroke="#2c3e50" stroke-width="2"/>
+</svg>
+</div>
+
+<h4>🏛️ Merkezi Sinir Sistemi (MSS):</h4>
+<ul>
+<li><strong>Beyin:</strong> Serebrum, serebellum, orta ve alt beyin</li>
+<li><strong>Omurilik:</strong> Medulla spinalis</li>
+<li><strong>Görevi:</strong> Bilgileri işler, yorumlar ve depolar; kaslara ve organlara emirler gönderir</li>
+</ul>
+
+<h4>🌐 Periferik Sinir Sistemi (PSS):</h4>
+
+<table>
+<thead>
+<tr><th>Alt Sistem</th><th>Kontrol Ettiği</th><th>İçerdiği</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Somatik Sinir Sistemi</strong></td><td>İskelet kaslarını (istemli kontrol)</td><td>Kafa çiftleri, Spinal sinirler</td></tr>
+<tr><td><strong>Otonom Sinir Sistemi</strong></td><td>Düz kaslar, salgı bezleri (istemsiz kontrol)</td><td>Sempatik + Parasempatik</td></tr>
+</tbody>
+</table>
+
+<div class="info-cards">
+<div class="info-card card-pink">
+<strong>⚡ Sempatik</strong>
+"Savaş veya Kaç" reaksiyonu<br>
+Enerji harcama, dış tehditlere yanıt
+</div>
+<div class="info-card card-blue">
+<strong>🧘 Parasempatik</strong>
+"Dinlen ve Sindir"<br>
+Enerji korunur, sakin durum sürdürülür
+</div>
+</div>
+
+<h3>💪 KAS SİSTEMİ</h3>
+
+<h4>🎭 Üç Kas Türü:</h4>
+
+<div class="info-cards">
+<div class="info-card card-pink">
+<strong>🏃 Çizgili Kaslar</strong>
+İskelet kasları<br>
+İstemli kontrol<br>
+Vücut ağırlığının %40-50'si
+</div>
+<div class="info-card card-blue">
+<strong>🫁 Düz Kaslar</strong>
+İç organların kasları<br>
+İstemsiz kontrol
+</div>
+<div class="info-card card-green">
+<strong>❤️ Kalp Kası (Miyokard)</strong>
+Sadece kalpte<br>
+İstemsiz kontrol<br>
+Çizgili görünümlü
+</div>
+</div>
+
+<p><em>Not: Düz kaslar ve miyokard birlikte vücut ağırlığının ancak %5-10'unu oluşturur.</em></p>
+
+<h3>🏷️ Kasların 4 Ortak Özelliği</h3>
+
+<ol>
+<li><strong>Eksitabilite</strong> - Uyarılabilme yeteneği</li>
+<li><strong>Kontraktilite</strong> - Kasılabilme yeteneği</li>
+<li><strong>Ekstensibilite</strong> - Uzayabilme, gerilebilme, iletebilme</li>
+<li><strong>Elastisite</strong> - Elastik olma, eski boyuna dönebilme</li>
+</ol>
+
+<h3>🦴 İskelet Kasının İşlevleri</h3>
+
+<ul>
+<li><strong>Hareket</strong></li>
+<li><strong>Korunma</strong></li>
+<li><strong>Isı meydana getirme</strong></li>
+<li><strong>Postür ve vücut pozisyonu</strong></li>
+<li><strong>Mekanik iş</strong></li>
+<li><strong>Yutma</strong></li>
+<li><strong>Solunum</strong></li>
+</ul>
+
+<div class="bilgi-kutu">
+<h4>📊 İskelet Kası Sayısal Bilgiler:</h4>
+<ul>
+<li><strong>Yetişkin:</strong> Vücut ağırlığının %40'ı</li>
+<li><strong>Çocuk:</strong> Vücut ağırlığının %50'si</li>
+</ul>
+
+<h4>🧪 İskelet Kasının Bileşimi:</h4>
+<ul>
+<li>%75 Su</li>
+<li>%20 Protein</li>
+<li>%5 Diğer organik ve inorganik bileşikler</li>
+</ul>
+</div>
+
+<h3>🏗️ İskelet Kasının Yapısı</h3>
+
+<p>Kas, hiyerarşik olarak küçük alt birimlerden oluşmuş kompleks bir yapıdır:</p>
+
+<div class="akis-diyagrami">
+<div class="akis-kutusu">KAS (Epimisyum ile sarılı)</div>
+<div class="akis-ok">↓ fasiküllerden oluşur</div>
+<div class="akis-kutusu">FASİKÜL (Perimisyum ile sarılı)</div>
+<div class="akis-ok">↓ kas fibrilleri demetidir</div>
+<div class="akis-kutusu">KAS FİBRİLİ / FİBRİ = KAS HÜCRESİ (Endomisyum ile sarılı)</div>
+<div class="akis-ok">↓ içerir</div>
+<div class="akis-kutusu">MİYOFİBRİLLER</div>
+<div class="akis-ok">↓ oluşur</div>
+<div class="akis-kutusu">SARKOMERLER (kasılmanın temel birimi)</div>
+<div class="akis-ok">↓ oluşur</div>
+<div class="akis-kutusu">MİYOFİLAMENTLER (Aktin + Miyozin)</div>
+</div>
+
+<h4>📦 Fasya'nın Fonksiyonları:</h4>
+<ul>
+<li>Kas fibrillerini korur</li>
+<li>Kasları kemiğe bağlar</li>
+<li>Sinir ve kan/lenf damarları için uygun bir ağ zemini sağlar</li>
+</ul>
+
+<h4>🧱 Fasya Katmanları:</h4>
+
+<table>
+<thead>
+<tr><th>Katman</th><th>Lokasyon</th><th>Özellik</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Epimisyum</strong></td><td>Kasın en dışı</td><td>Kas yüzeyini oluşturur, uçlara doğru daralarak <strong>tendon</strong> oluşturur</td></tr>
+<tr><td><strong>Perimisyum</strong></td><td>Fasikülleri sarar</td><td>Kas fibrillerini demetlere veya fasiküllere ayırır</td></tr>
+<tr><td><strong>Endomisyum</strong></td><td>Her kas fibrilinin etrafı</td><td>Tek bir kas fibrilinin (hücresinin) etrafını sarar</td></tr>
+</tbody>
+</table>
+
+<h3>🔬 İskelet Kası Fibrilleri (Kas Hücresi)</h3>
+
+<p>Bir kas fibrili (=kas hücresi) şu özelliklere sahiptir:</p>
+<ul>
+<li><strong>Tek bir kas hücresidir</strong></li>
+<li><strong>Çapı:</strong> 10-80 μm arasında</li>
+<li><strong>Silindirik yapıdadır</strong></li>
+<li><strong>Membranla çevrilidir</strong> (sarkolemma) - uyarılma ve impuls yayılımını mümkün kılar</li>
+<li><strong>Miyofibril demetleri içerir</strong></li>
+</ul>
+
+<h3>🧬 İskelet Kas Fibrilinin Temel Bileşenleri</h3>
+
+<table>
+<thead>
+<tr><th>Bileşen</th><th>Açıklama</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Sarkolemma</strong></td><td>Kas hücresi membranı</td></tr>
+<tr><td><strong>Sarkoplazma</strong></td><td>Sarkolemmanın içini dolduran kas hücresi sitoplazması</td></tr>
+<tr><td><strong>Nükleuslar</strong></td><td>Sarkolemmanın hemen altında 100 veya daha fazla çekirdek (çok çekirdekli!)</td></tr>
+<tr><td><strong>Sarkotübüler sistem</strong></td><td>T-tüpleri + Sarkoplazmik retikulum (Ca²⁺ regülasyonu)</td></tr>
+<tr><td><strong>Miyoglobinler</strong></td><td>O₂'yi sarkolemmadan alıp mitokondriye taşır</td></tr>
+<tr><td><strong>Glikojen deposu</strong></td><td>Enerji deposu</td></tr>
+<tr><td><strong>Miyofibriller</strong></td><td>Kas kasılmasının alt birimleri</td></tr>
+</tbody>
+</table>
+
+<h3>📡 T-Tüpleri (Transvers Tüpler)</h3>
+
+<div class="tanım">
+<h4>T-Tüpleri Nedir?</h4>
+<p>Sarkolemmanın, hücre içine uzanan periyodik kanallarıdır. Kası <strong>enine keserek</strong> ilerler.</p>
+</div>
+
+<h4>Görevleri:</h4>
+<ul>
+<li><strong>Sarkolemmada oluşan aksiyon potansiyelini hücre içine ileterek kasılmanın başlamasını sağlar</strong></li>
+<li>Sinirsel uyaranların, glikozun, O₂'nin ve iyonların hücre içine daha hızlı girmesini sağlar</li>
+<li>T-tüplerindeki <strong>voltaj sensörleri (DHP reseptörleri)</strong> aksiyon potansiyelini algılar</li>
+</ul>
+
+<h3>🏪 Sarkoplazmik Retikulum (SR)</h3>
+
+<div class="tanım">
+<h4>SR Nedir?</h4>
+<p>T-tüplerinin devamı olan bir <strong>düz endoplazmik retikulumdur.</strong> Kas hücresi içinde yaygın bir kanal ağı oluşturur.</p>
+<p><strong>🔑 Anahtar Özellik: Kasılmayı başlatacak olan KALSİYUM İYONU (Ca²⁺) DEPOLARI BURADADIR!</strong></p>
+</div>
+
+<h4>📚 SR'nin Yapısı:</h4>
+<ul>
+<li><strong>Terminal sisterna:</strong> SR'nin A-I bileşkesi yakınında genişleyen bölümü</li>
+<li><strong>Triad:</strong> T-tübül + 2 terminal sisterna (3'lü yapı)</li>
+</ul>
+
+<h4>⚙️ SR'nin Çalışma Mekanizması:</h4>
+<ol>
+<li>Kas hücresinde aksiyon potansiyeli oluşur → sarkolemmada yayılır</li>
+<li>T-tüpleri ile hücre içine geçer</li>
+<li>SR ağı boyunca yayılır</li>
+<li><strong>Ryanodin Reseptörü</strong> DHP'den gelen sinyali alır</li>
+<li>Kalsiyum kanalları açılır</li>
+<li>Ca²⁺ sarkoplazmaya salınır → <strong>KASILMA BAŞLAR!</strong></li>
+</ol>
+
+<div class="onemli">
+<h4>🔄 Kalsiyum Pompası:</h4>
+<p>SR membranında kasılma sonrasında kalsiyumu sarkoplazmadan tekrar SR'ye <strong>konsantrasyon gradyanının tersine doğru geri alan</strong> ve bu sebeple <strong>ATP tüketen</strong> Kalsiyum Pompası yer alır.</p>
+<p>Bu pompa <strong>kasın gevşemesini</strong> sağlar.</p>
+</div>
+
+<h3>🧵 Miyofibril</h3>
+
+<p>Miyofibriller, kas fibrilinin alt birimleridir:</p>
+<ul>
+<li><strong>Çap:</strong> 1-2 μm</li>
+<li><strong>Kas hacminin %80-90'ını</strong> oluşturur</li>
+<li><strong>Kas kasılmasının fonksiyonel birimidir</strong></li>
+<li>Her miyofibrilin etrafını sıvı dolu SR çevreler</li>
+<li>Seri olarak birbirlerine bağlı <strong>sarkomerlerden</strong> oluşur</li>
+<li>~1500 miyozin ve ~3000 aktin proteini içerir</li>
+</ul>
+
+<h3>🔲 Sarkomer - Kasılmanın Temel Birimi</h3>
+
+<div class="tanım">
+<h4>Sarkomer Nedir?</h4>
+<p><strong>İki Z membranı (diski, çizgisi) arasında kalan kısım</strong> sarkomerdir.</p>
+<p>Her miyofibrilde 10-100.000 uç uca dizilmiş sarkomer bulunur.</p>
+<p>Sarkomerlerin boyu kasıldığında 2 mikron kadardır.</p>
+</div>
+
+<h4>🏗️ Sarkomer Yapısı:</h4>
+<div class="diagram-alani">
+<h4>Sarkomerin Detaylı Yapısı</h4>
+<svg viewBox="0 0 800 300" xmlns="http://www.w3.org/2000/svg">
+<!-- Z çizgileri -->
+<line x1="100" y1="50" x2="100" y2="200" stroke="#2c3e50" stroke-width="4"/>
+<text x="100" y="40" text-anchor="middle" fill="#2c3e50" font-size="14" font-weight="bold">Z</text>
+<line x1="700" y1="50" x2="700" y2="200" stroke="#2c3e50" stroke-width="4"/>
+<text x="700" y="40" text-anchor="middle" fill="#2c3e50" font-size="14" font-weight="bold">Z</text>
+
+<!-- M çizgisi -->
+<line x1="400" y1="90" x2="400" y2="160" stroke="#e74c3c" stroke-width="3"/>
+<text x="400" y="80" text-anchor="middle" fill="#e74c3c" font-size="14" font-weight="bold">M</text>
+
+<!-- İnce filamentler (aktin) - sol -->
+<line x1="100" y1="100" x2="350" y2="100" stroke="#3498db" stroke-width="3"/>
+<line x1="100" y1="120" x2="350" y2="120" stroke="#3498db" stroke-width="3"/>
+<line x1="100" y1="140" x2="350" y2="140" stroke="#3498db" stroke-width="3"/>
+<line x1="100" y1="160" x2="350" y2="160" stroke="#3498db" stroke-width="3"/>
+
+<!-- İnce filamentler - sağ -->
+<line x1="450" y1="100" x2="700" y2="100" stroke="#3498db" stroke-width="3"/>
+<line x1="450" y1="120" x2="700" y2="120" stroke="#3498db" stroke-width="3"/>
+<line x1="450" y1="140" x2="700" y2="140" stroke="#3498db" stroke-width="3"/>
+<line x1="450" y1="160" x2="700" y2="160" stroke="#3498db" stroke-width="3"/>
+
+<!-- Kalın filamentler (miyozin) -->
+<rect x="250" y="85" width="300" height="10" fill="#8e44ad" stroke="#6c3483"/>
+<rect x="250" y="105" width="300" height="10" fill="#8e44ad" stroke="#6c3483"/>
+<rect x="250" y="125" width="300" height="10" fill="#8e44ad" stroke="#6c3483"/>
+<rect x="250" y="145" width="300" height="10" fill="#8e44ad" stroke="#6c3483"/>
+<rect x="250" y="165" width="300" height="10" fill="#8e44ad" stroke="#6c3483"/>
+
+<!-- Etiketler -->
+<text x="400" y="225" text-anchor="middle" fill="#2c3e50" font-size="14" font-weight="bold">SARKOMER</text>
+<text x="175" y="260" text-anchor="middle" fill="#3498db" font-size="12" font-weight="bold">İnce Aktin</text>
+<text x="400" y="260" text-anchor="middle" fill="#8e44ad" font-size="12" font-weight="bold">Kalın Miyozin</text>
+<text x="625" y="260" text-anchor="middle" fill="#3498db" font-size="12" font-weight="bold">İnce Aktin</text>
+
+<!-- Bandlar -->
+<text x="175" y="280" text-anchor="middle" fill="#555" font-size="11">I bandı</text>
+<text x="400" y="280" text-anchor="middle" fill="#555" font-size="11">A bandı</text>
+<text x="625" y="280" text-anchor="middle" fill="#555" font-size="11">I bandı</text>
+</svg>
+</div>
+
+<h4>Sarkomerdeki Bölgeler:</h4>
+
+<table>
+<thead>
+<tr><th>Yapı</th><th>Özellik</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Z çizgisi / diski</strong></td><td>Sarkomerin her iki ucu. Aktin filamentlerinin bağlandığı yer</td></tr>
+<tr><td><strong>I bandı</strong></td><td>Sadece ince (aktin) filamentleri içerir. Açık renkli görünür</td></tr>
+<tr><td><strong>A bandı</strong></td><td>Kalın (miyozin) filamentlerin tamamı + aktinin bir kısmı. Koyu renkli</td></tr>
+<tr><td><strong>H zonu</strong></td><td>A bandının ortasında sadece miyozin bulunan bölge</td></tr>
+<tr><td><strong>M çizgisi</strong></td><td>H zonunun ortasında, miyozin moleküllerini tutan bölge</td></tr>
+</tbody>
+</table>
+
+<h3>🧪 Kontraktil Proteinler: Aktin ve Miyozin</h3>
+
+<h4>📏 AKTİN (İnce Filament):</h4>
+
+<ul>
+<li><strong>Z membranına bağlıdır</strong></li>
+<li>Her aktin miyofilamenti iki fibröz aktin proteinin oluşturduğu bir <strong>çift sarmaldır (F-Aktin)</strong></li>
+<li>F-Aktin sarmalında <strong>globüler aktin (G-Aktin) monomeri</strong> denilen yaklaşık 200 küçük birim bulunur</li>
+<li>Her G-Aktin monomerinin kasılma sırasında <strong>miyozin bağlayan aktif bir bölgesi</strong> vardır</li>
+</ul>
+
+<h4>🧶 Aktin Üzerinde Bulunan Regülatör Proteinler:</h4>
+
+<div class="bilgi-kutu">
+<h4>1. Tropomiyozin:</h4>
+<p>Aktin miyofilamenti üzerinde uzanan protein molekülü. Her spiralde <strong>yedi G-Aktin aktif bölgesini örter</strong>. Dinlenimde miyozin bağlanmasını engeller.</p>
+
+<h4>2. Troponin Kompleksi (3 alt birimi):</h4>
+<ul>
+<li><strong>Troponin-T:</strong> Troponini tropomiyozine bağlar</li>
+<li><strong>Troponin-I:</strong> İstirahatte aktin ile miyozin arasında köprü kurulmasını önler (inhibe eder)</li>
+<li><strong>Troponin-C:</strong> <strong>Ca²⁺'u bağlar</strong> (kasılmayı başlatan)</li>
+</ul>
+</div>
+
+<div class="onemli">
+<h4>🎯 KRİTİK MEKANİZMA:</h4>
+<p>Troponin-Tropomiyozin kompleksi, G-Aktin'in aktif bölgeleri ile miyozin başı arasındaki etkileşimi düzenler. Ca²⁺ bağlanınca bu kompleks konum değiştirir ve miyozin bağlanma bölgesi açığa çıkar.</p>
+</div>
+
+<h4>💪 MİYOZİN (Kalın Filament):</h4>
+
+<ul>
+<li>Miyozinler aktin kümesinin arasındadırlar</li>
+<li><strong>Aktin bağlayan bir proteindir</strong></li>
+<li><strong>ATPaz aktivitesine sahiptir</strong></li>
+<li>Yapısı:
+<ul>
+<li><strong>İkiye bölünmüş globüler baş</strong> (ATPaz aktivitesi buradadır)</li>
+<li><strong>Boyun</strong> (menteşeler yardımıyla hareket eder)</li>
+<li><strong>Kuyruk</strong> (Hafif Miromiyozin)</li>
+</ul>
+</li>
+<li>Miyozin başı ve boynunun eklemli hareketi aktine bağlanmasını kolaylaştırır</li>
+</ul>
+
+<h3>📝 Diğer Önemli Kas Proteinleri</h3>
+
+<table>
+<thead>
+<tr><th>Protein</th><th>Fonksiyon</th><th>Klinik Önem</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Titin</strong></td><td>Vücudun en büyük proteinlerinden biri. Z'den M çizgisine uzanır. Sarkomerin aşırı gerilmesini önler. Kas gevşemesinde görev alır.</td><td>-</td></tr>
+<tr><td><strong>Nebulin</strong></td><td>Aktin filamentleri boyunca Z çizgisinde bulunur. Aktin filamentlerinin uzunluğunu düzenler.</td><td>-</td></tr>
+<tr><td><strong>Desmin</strong></td><td>Ara filamenttir. Z çizgisini sarkolemmaya bağlar.</td><td>-</td></tr>
+<tr><td><strong>Distrofin</strong></td><td>Aktini kas hücresi plazma membranına bağlar, intrasellüler stabilite sağlar</td><td><strong>Genetik eksikliği → Duchenne / Becker Musküler Distrofisi</strong></td></tr>
+</tbody>
+</table>
+
+<div class="onemli">
+<h4>🏥 Klinik Bilgi - Duchenne Musküler Distrofisi:</h4>
+<p>Distrofin proteinini kodlayan gendeki mutasyon <strong>Duchenne ve Becker musküler distrofiye</strong> neden olur. X'e bağlı resesif bir hastalıktır, erkekleri etkiler.</p>
+</div>
+
+<h3>🎯 Motor Birim (Motor Ünite)</h3>
+
+<div class="tanım">
+<h4>Motor Ünite Tanımı:</h4>
+<p>Bir tek motor nöron ile bunun innerve ettiği <strong>tüm kas lifleri birlikte motor birimi</strong> oluştururlar.</p>
+</div>
+
+<h4>📊 Motor Birim Özellikleri:</h4>
+<ul>
+<li>Her kas lifi <strong>bir motor sinir ucu</strong> ile bağlantılı olmak zorundadır</li>
+<li>Ortalama motor ünitede <strong>100-150 kas lifi</strong> bulunur</li>
+<li><strong>İnce ayar gerektiren kaslar</strong> (göz kasları, el): 6-30 kas lifi</li>
+<li><strong>Güçlü, ince ayar gerektirmeyen kaslar</strong> (bacak, sırt): 1000+ kas lifi</li>
+</ul>
+
+<h3>⚡ UYARILMA - KASILMA MEKANİZMASI</h3>
+
+<h4>Dönemler:</h4>
+<ol>
+<li><strong>Latent periyot:</strong> Uyarıdan kasılmanın başlamasına kadar geçen süre</li>
+<li><strong>Motor nöron uyarılması</strong></li>
+<li><strong>Kasılma periyodu</strong></li>
+<li><strong>Gevşeme periyodu</strong></li>
+</ol>
+
+<h3>🎬 KAYAN FİLAMENTLER TEORİSİ (Sliding Filament Theory)</h3>
+
+<p><strong>Bu teori kasın nasıl kasıldığını anlatır. 11 adımda gerçekleşir:</strong></p>
+
+<div class="bilgi-kutu">
+<h4>🔄 Kasılmanın 11 Adımı:</h4>
+<ol>
+<li><strong>Sinirsel uyaranlar nöromusküler kavşağa ulaşır.</strong></li>
+<li><strong>Asetilkolin</strong> motor sinir ucundan salınır ve motor son plaktaki (kas hücresi membranındaki) <strong>asetilkolin-kapılı sodyum kanallarının reseptörlerine</strong> bağlanır.</li>
+<li>Bağlanma <strong>depolarizasyonu</strong> başlatır. Oluşan aksiyon potansiyeli T-tüpleri ve sarkolemma boyunca yayılarak, sarkoplazmik retikulumdan <strong>Ca²⁺ salınımına</strong> neden olur.</li>
+<li><strong>Ca²⁺ troponin-C'ye bağlanır</strong>, troponin-tropomiyozin kompleksinin konumunu değiştirir. Tropomiyozin miyozin bağlanma bölgelerini açıkta bırakacak şekilde aktin üzerinde kayar.</li>
+<li>Ca²⁺ aynı zamanda miyozin başının <strong>ATPaz aktivitesini arttırır</strong>, ATP hidrolize olur ve enerji açığa çıkar.</li>
+<li>Açığa çıkan enerji miyozin başında "<strong>depolanır</strong>". Bu enerji, miyozin başının aktin filamentine doğru uzanarak <strong>çapraz köprü oluşturmasında</strong> kullanılır.</li>
+<li>Miyozin başları <strong>hamle vurumu (power stroke)</strong> denilen bir hareketle aktin filamentlerini çeker - miyofilamentler birbiri arasına geçecek şekilde. Böylece <strong>sarkomer boyu gittikçe kısalır</strong> (kasılma gerçekleşir).</li>
+<li><strong>Z diskleri birbirine yaklaşır</strong>, sarkomer boyu kısalır, kas fibrili kısalır, tüm kas kısalır.</li>
+<li>Sarkoplazmada bulunan ATP, kasılmadan sonra Ca²⁺'un aktivasyonu ile miyozin başına bağlanarak başın <strong>aktinden ayrılmasını</strong> sağlar.</li>
+<li>Döngü tekrarlanarak kasın boyu kısalmaya devam eder.</li>
+<li>Gevşemenin başlaması için <strong>kalsiyumun tekrar SR'ye taşınması</strong> gerekir. Bu, ATP ile çalışan <strong>kalsiyum pompası</strong> tarafından gerçekleştirilir.</li>
+</ol>
+</div>
+
+<h4>📏 Sayılarla Kasılma:</h4>
+<ul>
+<li>Her bir bağlanma, kırılma, ayrılma olayında kasın boyu yaklaşık <strong>%1 oranında kısalır</strong></li>
+<li>Her bir kalın filament yaklaşık <strong>300 adet miyozin başı</strong> içerir</li>
+<li>Hızlı kasılmada miyozin başları saniyede yaklaşık <strong>5 kez</strong> aynı süreci tekrarlar</li>
+</ul>
+
+<h3>😌 Kas Gevşemesi</h3>
+
+<div class="bilgi-kutu">
+<h4>Gevşeme Adımları:</h4>
+<ol>
+<li>Sinirsel uyarı sonlanır</li>
+<li>Kalsiyum SR'ye geri pompalanır (Ca²⁺ pompası ile, ATP harcanır)</li>
+<li>Kalsiyum Troponin'den ayrılır</li>
+<li>Aktinin miyozin bağlama kısmı yeniden örtülür (tropomiyozin tarafından)</li>
+<li>Çapraz köprüler ayrılır</li>
+<li>Kalsiyum ortamdan uzaklaşınca ATPaz enzim aktivitesi de azalır</li>
+</ol>
+</div>
+
+<div class="onemli">
+<h4>⚠️ Spazm:</h4>
+<p>Sarkoplazmada aşırı kalsiyum varsa veya uzaklaştırılamamışsa <strong>spazm</strong> meydana gelir. Yani kas gevşeyemez.</p>
+</div>
+
+<h3>💔 Kas Yorgunluğu</h3>
+
+<p>Bir iskelet kası lifi tekrar tekrar uyarıldığında, uyarı devam etse bile lifin oluşturduğu gerim sonuçta azalır. Bu <strong>kas yorgunluğu</strong> olarak bilinir.</p>
+
+<p>Yorulmuş kasın özellikleri:</p>
+<ul>
+<li><strong>Azalmış kasılma hızı</strong></li>
+<li><strong>Daha yavaş gevşeme</strong></li>
+</ul>
+
+<h3>⚡ Kasılmada Enerji Kaynakları</h3>
+
+<div class="formul">
+<strong>ATP → ADP + P (enerji)</strong><br>
+<em>Filamentlerin kayması için ATP gereklidir</em><br>
+ATPaz enzimi miyozin başında bulunur
+</div>
+
+<h3>💎 Kalsiyum (Ca²⁺) - Kasılmanın Anahtarı</h3>
+
+<div class="bilgi-kutu">
+<h4>🔬 Dinlenimde:</h4>
+<p>Dinlenmekte olan bir kas lifinde ince ve kalın filamentleri çevreleyen sitozoldeki <strong>serbest kalsiyum çok düşüktür: yaklaşık 10⁻⁷ mol/L</strong>. Bu düşük Ca konsantrasyonunda sadece çok az sayıda troponinin kalsiyum bağlanma bölgeleri doludur, bu nedenle çapraz köprü aktivitesi tropomiyozin tarafından <strong>hemen hemen tamamen engellenmiş durumdadır</strong>.</p>
+</div>
+
+<div class="onemli">
+<h4>🎯 Kalsiyum Kuralları:</h4>
+<ul>
+<li><strong>Kalsiyum olmazsa kasılma OLMAZ!</strong></li>
+<li><strong>Aşırı kalsiyum SPAZMA neden olur</strong> (gevşeme gerçekleşmez)</li>
+</ul>
+<p>Sitozolik Ca konsantrasyonu, Ca bağlı troponin sayısını ve çapraz köprü oluşması için uygun aktin bağlanma bölgelerinin sayısını belirler.</p>
+</div>
+
+<h3>💀 Rigor Mortis (Ölüm Katılığı)</h3>
+
+<div class="tanım">
+<h4>Rigor Mortis Nedir?</h4>
+<p>Ölümden birkaç saat sonra başlayıp yaklaşık <strong>12 saat süren</strong> vücuttaki tüm kasların sürekli kasılma haline geçmesi durumudur.</p>
+</div>
+
+<h4>🔄 Oluşum Mekanizması:</h4>
+
+<div class="akis-diyagrami">
+<div class="akis-kutusu">ÖLÜM</div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">Hücre içi ATP azalır</div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">Hücre membranları yapısını kaybeder<br>Ca²⁺ iyonları sızmaya başlar</div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">Aktin filamentleri miyozin başlarına bağlı kalır</div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">S-1 baş kısmına bağlanacak ATP kalmaz</div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">Çapraz köprüler ayrılamaz (F-aktin ayrılamaz)</div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">Kas gevşemesi oluşmaz</div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">RİGOR MORTİS (Ölüm Katılığı)</div>
+</div>
+
+<div class="bilgi-kutu">
+<h4>⏰ Zaman Çizelgesi:</h4>
+<ul>
+<li><strong>Başlangıç:</strong> Ölümden birkaç saat sonra</li>
+<li><strong>Süresi:</strong> Yaklaşık 12 saat (tam katılık)</li>
+<li><strong>Çözülme:</strong> Ölümden 48-60 saat sonra (kas dokusunun bozulmasına bağlı)</li>
+</ul>
+</div>
+
+</section>
+
+<!-- SİNİR-KAS TESTİ -->
+<div class="quiz-container" id="test3">
+<h3>📝 BÖLÜM 3 TESTİ: SİNİR-KAS FİZYOLOJİSİ (20 SORU)</h3>
+
+<div class="skor-panel">
+<h4>🎯 Skorun:</h4>
+<div class="skor-deger"><span id="skor3">0</span> / 20</div>
+<div class="progress-bar"><div class="progress-fill" id="progress3"></div></div>
+</div>
+
+<div class="soru" data-test="3">
+<div class="soru-basligi">1. Otonom sinir sistemi hangi iki alt sistemden oluşur?</div>
+<div class="secenek" data-dogru="false">A) Somatik ve Viseral</div>
+<div class="secenek" data-dogru="true">B) Sempatik ve Parasempatik</div>
+<div class="secenek" data-dogru="false">C) Motor ve Duyusal</div>
+<div class="secenek" data-dogru="false">D) Efferent ve Afferent</div>
+<div class="secenek" data-dogru="false">E) Merkezi ve Periferik</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Otonom sinir sistemi sempatik (savaş/kaç) ve parasempatik (dinlen/sindir) olarak ikiye ayrılır. Düz kaslar, kalp ve salgı bezlerini kontrol eder.</div>
+</div>
+
+<div class="soru" data-test="3">
+<div class="soru-basligi">2. Yetişkin insanda iskelet kası vücut ağırlığının yüzde kaçını oluşturur?</div>
+<div class="secenek" data-dogru="false">A) %20</div>
+<div class="secenek" data-dogru="false">B) %30</div>
+<div class="secenek" data-dogru="true">C) %40</div>
+<div class="secenek" data-dogru="false">D) %50</div>
+<div class="secenek" data-dogru="false">E) %60</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - Yetişkinde iskelet kası vücut ağırlığının %40'ını, çocuklarda ise %50'sini oluşturur.</div>
+</div>
+
+<div class="soru" data-test="3">
+<div class="soru-basligi">3. Aşağıdakilerden hangisi kasların ortak özelliklerinden DEĞİLDİR?</div>
+<div class="secenek" data-dogru="false">A) Eksitabilite</div>
+<div class="secenek" data-dogru="false">B) Kontraktilite</div>
+<div class="secenek" data-dogru="false">C) Ekstensibilite</div>
+<div class="secenek" data-dogru="false">D) Elastisite</div>
+<div class="secenek" data-dogru="true">E) Permeabilite</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: E</strong> - Kasların ortak 4 özelliği: Eksitabilite (uyarılabilme), Kontraktilite (kasılabilme), Ekstensibilite (uzayabilme), Elastisite (elastik olma). Permeabilite geçirgenliktir, hücre zarı özelliğidir.</div>
+</div>
+
+<div class="soru" data-test="3">
+<div class="soru-basligi">4. Tek bir kas fibrilinin (kas hücresinin) etrafını saran fasya katmanı hangisidir?</div>
+<div class="secenek" data-dogru="false">A) Epimisyum</div>
+<div class="secenek" data-dogru="false">B) Perimisyum</div>
+<div class="secenek" data-dogru="true">C) Endomisyum</div>
+<div class="secenek" data-dogru="false">D) Sarkolemma</div>
+<div class="secenek" data-dogru="false">E) Fasikül</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - Endomisyum tek bir kas hücresini sarar. Perimisyum fasikülleri, Epimisyum ise kasın tamamını sarar (ve uçta tendon oluşturur).</div>
+</div>
+
+<div class="soru" data-test="3">
+<div class="soru-basligi">5. Kasılmanın temel (fonksiyonel) birimi nedir?</div>
+<div class="secenek" data-dogru="false">A) Miyofibril</div>
+<div class="secenek" data-dogru="false">B) Kas fibrili</div>
+<div class="secenek" data-dogru="true">C) Sarkomer</div>
+<div class="secenek" data-dogru="false">D) Fasikül</div>
+<div class="secenek" data-dogru="false">E) Motor ünite</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - Sarkomer, iki Z diski arasında kalan bölge olup kasılmanın temel fonksiyonel birimidir. Miyofibriller çok sayıda sarkomerden oluşur.</div>
+</div>
+
+<div class="soru" data-test="3">
+<div class="soru-basligi">6. Sarkoplazmik retikulum (SR) hangi iyonun deposu olarak görev yapar?</div>
+<div class="secenek" data-dogru="false">A) Sodyum (Na⁺)</div>
+<div class="secenek" data-dogru="false">B) Potasyum (K⁺)</div>
+<div class="secenek" data-dogru="true">C) Kalsiyum (Ca²⁺)</div>
+<div class="secenek" data-dogru="false">D) Klor (Cl⁻)</div>
+<div class="secenek" data-dogru="false">E) Magnezyum (Mg²⁺)</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - SR, Ca²⁺ deposudur. Kasılmayı başlatacak olan kalsiyum, aksiyon potansiyeli sonrası SR'den sarkoplazmaya salınır.</div>
+</div>
+
+<div class="soru" data-test="3">
+<div class="soru-basligi">7. Triad yapısı neyi içerir?</div>
+<div class="secenek" data-dogru="false">A) 3 sarkomer</div>
+<div class="secenek" data-dogru="false">B) 3 kas fibrili</div>
+<div class="secenek" data-dogru="true">C) 1 T-tübül + 2 terminal sisterna</div>
+<div class="secenek" data-dogru="false">D) 3 miyofibril</div>
+<div class="secenek" data-dogru="false">E) 3 motor nöron</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - Triad; bir T-tübül ve onun iki yanındaki terminal sisternalardan (SR'nin genişlemiş uçları) oluşur. Burada elektriksel uyarı kimyasal sinyale dönüşür (DHP-Ryanodin).</div>
+</div>
+
+<div class="soru" data-test="3">
+<div class="soru-basligi">8. Troponin'in hangi alt birimi kalsiyumu bağlar?</div>
+<div class="secenek" data-dogru="false">A) Troponin-T</div>
+<div class="secenek" data-dogru="false">B) Troponin-I</div>
+<div class="secenek" data-dogru="true">C) Troponin-C</div>
+<div class="secenek" data-dogru="false">D) Troponin-A</div>
+<div class="secenek" data-dogru="false">E) Troponin-M</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - Troponin-C (Calcium) kalsiyumu bağlar. Troponin-T tropomiyozine bağlanır, Troponin-I ise miyozin bağlanmasını inhibe eder (istirahatte).</div>
+</div>
+
+<div class="soru" data-test="3">
+<div class="soru-basligi">9. İnce filament (aktin) hangi yapıya bağlıdır?</div>
+<div class="secenek" data-dogru="false">A) M çizgisi</div>
+<div class="secenek" data-dogru="true">B) Z membranı (diski)</div>
+<div class="secenek" data-dogru="false">C) H zonu</div>
+<div class="secenek" data-dogru="false">D) A bandı</div>
+<div class="secenek" data-dogru="false">E) Sarkolemma</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Aktin (ince) filamentler Z membranına (diskine) bağlıdır ve oradan sarkomerin ortasına doğru uzanır. Miyozinler ise M çizgisinde tutunur.</div>
+</div>
+
+<div class="soru" data-test="3">
+<div class="soru-basligi">10. Nöromüsküler kavşakta motor sinir ucundan salınan nörotransmitter nedir?</div>
+<div class="secenek" data-dogru="false">A) Noradrenalin</div>
+<div class="secenek" data-dogru="false">B) Dopamin</div>
+<div class="secenek" data-dogru="true">C) Asetilkolin</div>
+<div class="secenek" data-dogru="false">D) Serotonin</div>
+<div class="secenek" data-dogru="false">E) GABA</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - Asetilkolin (ACh) motor nörondan salınır ve motor son plaktaki asetilkolin-kapılı sodyum kanallarına bağlanarak kas hücresini depolarize eder.</div>
+</div>
+
+<div class="soru" data-test="3">
+<div class="soru-basligi">11. Aşağıdakilerden hangisi Duchenne musküler distrofisinden sorumludur?</div>
+<div class="secenek" data-dogru="false">A) Titin</div>
+<div class="secenek" data-dogru="false">B) Nebulin</div>
+<div class="secenek" data-dogru="false">C) Desmin</div>
+<div class="secenek" data-dogru="true">D) Distrofin</div>
+<div class="secenek" data-dogru="false">E) Tropomiyozin</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: D</strong> - Distrofin proteinini kodlayan gendeki mutasyon Duchenne ve Becker musküler distrofilere neden olur. Distrofin aktini hücre zarına bağlayarak stabilite sağlar.</div>
+</div>
+
+<div class="soru" data-test="3">
+<div class="soru-basligi">12. Dinlenim halindeki kas hücresinde sitozolik serbest Ca²⁺ konsantrasyonu yaklaşık ne kadardır?</div>
+<div class="secenek" data-dogru="false">A) 10⁻³ mol/L</div>
+<div class="secenek" data-dogru="false">B) 10⁻⁵ mol/L</div>
+<div class="secenek" data-dogru="true">C) 10⁻⁷ mol/L</div>
+<div class="secenek" data-dogru="false">D) 10⁻¹ mol/L</div>
+<div class="secenek" data-dogru="false">E) 1 mol/L</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - Dinlenimde sitozolik Ca²⁺ çok düşüktür: 10⁻⁷ mol/L. Bu düşük düzeyde kasılma olmaz. Uyarı sonrası SR'den Ca²⁺ salınınca kasılma başlar.</div>
+</div>
+
+<div class="soru" data-test="3">
+<div class="soru-basligi">13. Vücudun en büyük proteinlerinden biri olan, sarkomerin aşırı gerilmesini önleyen protein hangisidir?</div>
+<div class="secenek" data-dogru="true">A) Titin</div>
+<div class="secenek" data-dogru="false">B) Aktin</div>
+<div class="secenek" data-dogru="false">C) Miyozin</div>
+<div class="secenek" data-dogru="false">D) Nebulin</div>
+<div class="secenek" data-dogru="false">E) Distrofin</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: A</strong> - Titin, vücudun en büyük proteinlerinden biridir. Z çizgisinden M çizgisine uzanır ve sarkomerin aşırı gerilmesini önler, gevşemede rol oynar.</div>
+</div>
+
+<div class="soru" data-test="3">
+<div class="soru-basligi">14. Rigor mortis (ölüm katılığı) hangi mekanizma ile oluşur?</div>
+<div class="secenek" data-dogru="false">A) Kalsiyum eksikliği</div>
+<div class="secenek" data-dogru="false">B) ATP artışı</div>
+<div class="secenek" data-dogru="true">C) ATP'nin tükenmesi nedeniyle çapraz köprülerin ayrılamaması</div>
+<div class="secenek" data-dogru="false">D) Sinir sistemi aktivasyonu</div>
+<div class="secenek" data-dogru="false">E) Soğuma</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - Ölüm sonrası ATP tükenir. Miyozin başının aktinden ayrılması için ATP gerekir. ATP olmayınca çapraz köprüler ayrılamaz ve kas katılaşır.</div>
+</div>
+
+<div class="soru" data-test="3">
+<div class="soru-basligi">15. Miyozin başının ATPaz aktivitesini neler artırır?</div>
+<div class="secenek" data-dogru="false">A) Sodyum</div>
+<div class="secenek" data-dogru="false">B) Potasyum</div>
+<div class="secenek" data-dogru="true">C) Kalsiyum</div>
+<div class="secenek" data-dogru="false">D) Magnezyum</div>
+<div class="secenek" data-dogru="false">E) Klor</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - Kalsiyum, troponin-C'ye bağlanmakla kalmaz, aynı zamanda miyozin başının ATPaz aktivitesini de artırarak enerji açığa çıkarılmasını sağlar.</div>
+</div>
+
+<div class="soru" data-test="3">
+<div class="soru-basligi">16. Motor ünitedeki kas lifi sayısı ince ayar gerektiren kaslarda (göz kasları gibi) genellikle ne kadardır?</div>
+<div class="secenek" data-dogru="true">A) 6-30 kas lifi</div>
+<div class="secenek" data-dogru="false">B) 100-150 kas lifi</div>
+<div class="secenek" data-dogru="false">C) 500-700 kas lifi</div>
+<div class="secenek" data-dogru="false">D) 1000+ kas lifi</div>
+<div class="secenek" data-dogru="false">E) 5000+ kas lifi</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: A</strong> - Göz kasları gibi ince ayar gerektiren kaslarda motor ünite 6-30 kas lifi içerir. Ortalamada 100-150 liftir. Güçlü bacak kaslarında 1000+ lif olabilir.</div>
+</div>
+
+<div class="soru" data-test="3">
+<div class="soru-basligi">17. Kalsiyumun kasılma sonrası sarkoplazmadan SR'ye geri taşınması için ne gerekir?</div>
+<div class="secenek" data-dogru="false">A) Sadece difüzyon</div>
+<div class="secenek" data-dogru="false">B) Asetilkolin</div>
+<div class="secenek" data-dogru="true">C) ATP (kalsiyum pompası)</div>
+<div class="secenek" data-dogru="false">D) Sodyum gradyanı</div>
+<div class="secenek" data-dogru="false">E) Potasyum</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - Kalsiyum pompası (SERCA) ATP kullanarak kalsiyumu gradyana ters yönde SR'ye geri alır. Böylece gevşeme gerçekleşir. ATP yoksa spazm/rigor oluşur.</div>
+</div>
+
+<div class="soru" data-test="3">
+<div class="soru-basligi">18. Her bir kalın filament (miyozin) yaklaşık kaç miyozin başı içerir?</div>
+<div class="secenek" data-dogru="false">A) 50</div>
+<div class="secenek" data-dogru="false">B) 100</div>
+<div class="secenek" data-dogru="false">C) 200</div>
+<div class="secenek" data-dogru="true">D) 300</div>
+<div class="secenek" data-dogru="false">E) 500</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: D</strong> - Her kalın filament yaklaşık 300 adet miyozin başı içerir. Bu başlar aktinle çapraz köprü kurarak kasılmayı gerçekleştirir.</div>
+</div>
+
+<div class="soru" data-test="3">
+<div class="soru-basligi">19. Aşağıdaki olaylardan hangisi sarkoplazmada aşırı Ca²⁺ birikimi sonucu oluşur?</div>
+<div class="secenek" data-dogru="false">A) Gevşeme</div>
+<div class="secenek" data-dogru="false">B) Paralizi</div>
+<div class="secenek" data-dogru="true">C) Spazm</div>
+<div class="secenek" data-dogru="false">D) Atrofi</div>
+<div class="secenek" data-dogru="false">E) Hipertrofi</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - Sarkoplazmada aşırı kalsiyum birikimi veya uzaklaştırılamaması durumunda kas gevşeyemez ve spazm oluşur. Bu durum tetanoz, hipokalsemi gibi durumlarla ilişkilidir.</div>
+</div>
+
+<div class="soru" data-test="3">
+<div class="soru-basligi">20. Rigor mortisin ortadan kalkma süresi yaklaşık ne kadardır?</div>
+<div class="secenek" data-dogru="false">A) 6-12 saat</div>
+<div class="secenek" data-dogru="false">B) 12-24 saat</div>
+<div class="secenek" data-dogru="false">C) 24-36 saat</div>
+<div class="secenek" data-dogru="true">D) 48-60 saat</div>
+<div class="secenek" data-dogru="false">E) 72-96 saat</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: D</strong> - Rigor mortis ölümden birkaç saat sonra başlar, yaklaşık 12 saat sürer ve kas dokusunun bozulmasına bağlı olarak ölümden 48-60 saat sonra ortadan kalkar.</div>
+</div>
+
+<button class="btn-reset" onclick="resetQuiz(3)">🔄 Testi Sıfırla</button>
+</div>
+
+<!-- ============================== -->
+<!-- BÖLÜM 4: SOLUNUM SİSTEMİ -->
+<!-- ============================== -->
+<section class="konu" id="bolum4">
+<h2>4️⃣ SOLUNUM SİSTEMİ FİZYOLOJİSİ</h2>
+
+<h3>🫁 Solunum Sisteminin Görevleri</h3>
+
+<div class="onemli">
+<h4>🎯 Birincil Görev:</h4>
+<p><strong>İç ve dış ortam arasında gaz alışverişini sağlamak (SOLUNUM).</strong></p>
+</div>
+
+<h4>📋 Diğer Önemli Görevler:</h4>
+<ul>
+<li><strong>Kan hidrojen iyon dengesinin</strong> (pH) ayarlanması</li>
+<li><strong>Alınan havayı</strong> nemlendirme, ısıtma veya soğutma</li>
+<li><strong>Pulmoner kapiller yatağın filtre görevi</strong></li>
+<li><strong>Yabancı maddelere karşı savunma</strong> (fagositoz ve mukosilier hareket)</li>
+<li><strong>Pulmoner kapillerlerde</strong> kan depolama</li>
+</ul>
+
+<h3>🫁 Akciğerlerin Yapısal Özellikleri</h3>
+
+<div class="bilgi-kutu">
+<h4>📊 Etkileyici Sayılar:</h4>
+<ul>
+<li><strong>Temel fonksiyon ünitesi:</strong> Asinüs</li>
+<li>Her asinüs <strong>100 alveoler duktusa</strong> dallanır</li>
+<li>Her alveoler duktus <strong>20 alveolde</strong> sonlanır</li>
+<li>Her akciğerde <strong>300 milyon alveol</strong> bulunur</li>
+<li>Toplam gaz değişim alanı: <strong>70 m²</strong> (yaklaşık bir tenis kortu!)</li>
+<li>Her akciğer için <strong>30 milyar kapiller</strong> (alveol başına 100 kapiller)</li>
+</ul>
+</div>
+
+<h3>🌿 Bronşiollerin Otonom Sinirlenmesi</h3>
+
+<table>
+<thead>
+<tr><th>Uyarı</th><th>Nörotransmitter</th><th>Etki</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Sempatik</strong></td><td>Noradrenalin (NA), Adrenalin (A)</td><td><strong>Bronşiollerde GENİŞLEME</strong> (bronkodilatasyon)</td></tr>
+<tr><td><strong>Parasempatik</strong></td><td>Asetilkolin (Ach)</td><td><strong>Bronşiollerde DARALMA</strong> (bronkokonstriksiyon)</td></tr>
+</tbody>
+</table>
+
+<div class="onemli">
+<h4>💊 Klinik Not:</h4>
+<p>Astım krizlerinde sempatomimetik ilaçlar (salbutamol vb.) kullanılır çünkü sempatik sistem bronşlarını genişletir.</p>
+</div>
+
+<h3>📐 AKCİĞER HACİM VE KAPASİTELERİ</h3>
+
+<p><strong>Statik Solunum Parametreleri:</strong></p>
+
+<h4>🔵 4 Temel Hacim:</h4>
+
+<table>
+<thead>
+<tr><th>Hacim</th><th>Tanım</th><th>Değer</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>1. Soluk Hacmi (Tidal Volüm, TV)</strong></td><td>Her normal solunum hareketi ile akciğerlere alınan veya çıkarılan hava hacmi</td><td><strong>~500 ml</strong></td></tr>
+<tr><td><strong>2. İnspirasyon Yedek Hacmi (IRV)</strong></td><td>Normal soluk hacminin üzerine fazladan alınabilen hacim</td><td><strong>~3000-3100 ml</strong></td></tr>
+<tr><td><strong>3. Ekspirasyon Yedek Hacmi (ERV)</strong></td><td>Normal ekspirasyon sonrası zorlu bir ekspirasyonla fazladan çıkarılabilen hacim</td><td><strong>~1100-1200 ml</strong></td></tr>
+<tr><td><strong>4. Rezidüel (Tortu) Hacim (RV)</strong></td><td>En zorlu ekspirasyondan sonra akciğerlerde kalan hava hacmi</td><td><strong>~1200 ml</strong></td></tr>
+</tbody>
+</table>
+
+<h4>🟢 4 Temel Kapasite:</h4>
+
+<div class="formul">
+<strong>Kapasite = 2 veya daha fazla hacmin toplamı</strong>
+</div>
+
+<table>
+<thead>
+<tr><th>Kapasite</th><th>Formül</th><th>Değer</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>İnspirasyon Kapasitesi (IC)</strong></td><td>TV + IRV</td><td>~3500-3600 ml</td></tr>
+<tr><td><strong>Fonksiyonel Rezidüel Kapasite (FRC)</strong></td><td>ERV + RV</td><td>~2300-2400 ml</td></tr>
+<tr><td><strong>Vital Kapasite (VC)</strong></td><td>TV + IRV + ERV</td><td><strong>~4600-4800 ml</strong></td></tr>
+<tr><td><strong>Total Akciğer Kapasitesi (TLC)</strong></td><td>VC + RV</td><td><strong>~6000 ml</strong></td></tr>
+</tbody>
+</table>
+
+<div class="diagram-alani">
+<h4>Akciğer Hacim ve Kapasiteleri</h4>
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<!-- Total Akciğer Kapasitesi Box -->
+<rect x="50" y="50" width="500" height="350" fill="none" stroke="#2c3e50" stroke-width="3"/>
+<text x="300" y="40" text-anchor="middle" fill="#2c3e50" font-size="14" font-weight="bold">TOTAL AKCİĞER KAPASİTESİ (6000 ml)</text>
+
+<!-- IRV -->
+<rect x="50" y="50" width="500" height="130" fill="#f1c40f" stroke="#d4a800"/>
+<text x="300" y="120" text-anchor="middle" fill="#5c3c00" font-size="16" font-weight="bold">İnspirasyon Yedek Hacmi (IRV)</text>
+<text x="300" y="145" text-anchor="middle" fill="#5c3c00" font-size="14">~3100 ml</text>
+
+<!-- TV -->
+<rect x="50" y="180" width="500" height="50" fill="#3498db" stroke="#1f6391"/>
+<text x="300" y="205" text-anchor="middle" fill="white" font-size="14" font-weight="bold">Soluk Hacmi - TV</text>
+<text x="300" y="222" text-anchor="middle" fill="white" font-size="12">~500 ml</text>
+
+<!-- ERV -->
+<rect x="50" y="230" width="500" height="80" fill="#e67e22" stroke="#a5551a"/>
+<text x="300" y="265" text-anchor="middle" fill="white" font-size="14" font-weight="bold">Ekspirasyon Yedek Hacmi (ERV)</text>
+<text x="300" y="285" text-anchor="middle" fill="white" font-size="12">~1200 ml</text>
+
+<!-- RV -->
+<rect x="50" y="310" width="500" height="90" fill="#7f8c8d" stroke="#576364"/>
+<text x="300" y="345" text-anchor="middle" fill="white" font-size="14" font-weight="bold">Rezidüel (Tortu) Hacim - RV</text>
+<text x="300" y="365" text-anchor="middle" fill="white" font-size="12">~1200 ml</text>
+
+<!-- Kapasiteler (sağ taraf) -->
+<!-- İC -->
+<path d="M 560 50 L 580 50 L 580 230 L 560 230" fill="none" stroke="#27ae60" stroke-width="3"/>
+<text x="700" y="130" text-anchor="middle" fill="#27ae60" font-size="14" font-weight="bold">İnspirasyon</text>
+<text x="700" y="150" text-anchor="middle" fill="#27ae60" font-size="14" font-weight="bold">Kapasitesi (IC)</text>
+<text x="700" y="175" text-anchor="middle" fill="#27ae60" font-size="12">~3600 ml</text>
+
+<!-- FRC -->
+<path d="M 560 230 L 580 230 L 580 400 L 560 400" fill="none" stroke="#8e44ad" stroke-width="3"/>
+<text x="700" y="300" text-anchor="middle" fill="#8e44ad" font-size="14" font-weight="bold">Fonksiyonel Rezidüel</text>
+<text x="700" y="320" text-anchor="middle" fill="#8e44ad" font-size="14" font-weight="bold">Kapasite (FRC)</text>
+<text x="700" y="345" text-anchor="middle" fill="#8e44ad" font-size="12">~2400 ml</text>
+
+<!-- Vital Kapasite -->
+<path d="M 30 50 L 10 50 L 10 310 L 30 310" fill="none" stroke="#e74c3c" stroke-width="3"/>
+<text x="400" y="435" text-anchor="middle" fill="#e74c3c" font-size="14" font-weight="bold">Vital Kapasite (VC) = TV + IRV + ERV ≈ 4800 ml</text>
+</svg>
+</div>
+
+<h3>⏱️ Dinamik Parametre: Solunum Dakika Hacmi</h3>
+
+<div class="formul">
+<strong>Solunum Dakika Hacmi = Soluk Hacmi × Soluk Frekansı</strong><br>
+= 500 ml × 12 dk⁻¹<br>
+= <strong>6 L/dakika</strong>
+</div>
+
+<h3>🔧 SOLUNUM MEKANİĞİ ve VENTİLASYON</h3>
+
+<h4>3 Temel Kavram:</h4>
+<ul>
+<li><strong>Alveoler basınç</strong></li>
+<li><strong>Plevral basınç</strong></li>
+<li><strong>Akciğer kompliansı</strong></li>
+</ul>
+
+<h3>💨 Plevral Basınç (İntraplevral Basınç)</h3>
+
+<div class="tanım">
+<h4>Plevral Basınç Nedir?</h4>
+<p><strong>Akciğer ve göğüs çeperi plevrası arasındaki sıvı basıncıdır.</strong></p>
+</div>
+
+<div class="bilgi-kutu">
+<h4>🧠 İntraplevral Basıncın Mantığı:</h4>
+<p>Akciğerlerde çok bol olan <strong>elastik lifler</strong> organı içeri çekerek küçültmeye çalışır. Akciğerin göğüs duvarından uzaklaşmasıyla plevral aralığın büyümesi <strong>intraplevral basıncı azaltır</strong>.</p>
+<p><strong>Normal intraplevral basınç NEGATİFTİR!</strong> (Yaklaşık -5 cmH₂O). Atmosfer basıncından düşüktür.</p>
+</div>
+
+<h3>🌬️ Alveoler Basınç</h3>
+
+<div class="tanım">
+<p>Akciğer alveolleri içindeki basınçtır.</p>
+<p><strong>Normal değer: 0 mmHg</strong> (ya da 760 mmHg, çünkü atmosfer basıncıdır)</p>
+</div>
+
+<h3>↗️ İNSPİRASYON (Soluk Alma) Mekanizması</h3>
+
+<div class="akis-diyagrami">
+<div class="akis-kutusu">Diafragma ve eksternal interkostal kaslar <strong>KASILIR</strong></div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">Torasik (göğüs) aralığın hacmi <strong>ARTAR</strong></div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">İntraplevral basıncın <strong>NEGATİVİTESİ ARTAR</strong></div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">Akciğerler <strong>GENİŞLER</strong></div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">İntrapulmoner basınç <strong>NEGATİFLEŞİR</strong></div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">🌬️ <strong>Hava akciğerlere DOLAR</strong></div>
+</div>
+
+<h3>↘️ EKSPİRASYON (Soluk Verme) Mekanizması</h3>
+
+<div class="akis-diyagrami">
+<div class="akis-kutusu">Diafragma ve eksternal interkostal kaslar <strong>GEVŞER</strong></div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">Torasik aralığın hacmi <strong>AZALIR</strong></div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">İntraplevral basıncın <strong>NEGATİVİTESİ AZALIR</strong></div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">Akciğerler <strong>BÜZÜLÜR</strong></div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">İntrapulmoner basınç atmosferik basıncın <strong>ÜZERİNE YÜKSELİR</strong></div>
+<div class="akis-ok">↓</div>
+<div class="akis-kutusu">💨 <strong>Hava akciğerlerden ÇIKAR</strong></div>
+</div>
+
+<h3>🎈 Akciğerlerin Kompliansı (Esneklik)</h3>
+
+<div class="tanım">
+<h4>Komplians Nedir?</h4>
+<p><strong>Transpulmoner basıncın her ünite artışına karşılık, akciğerlerdeki genişleme derecesine komplians denir.</strong></p>
+<p>Yani akciğerin <strong>kolayca genişleme yeteneği</strong>dir.</p>
+</div>
+
+<div class="formul">
+Transpulmoner basınç 1 cmH₂O yükseldiğinde<br>
+→ Akciğerler <strong>200 ml hacme ulaşır</strong>
+</div>
+
+<h4>🧬 Akciğer Elastisitesini Belirleyen 2 Faktör:</h4>
+<ol>
+<li><strong>Akciğer dokusunun elastik güçleri</strong> (elastin ve kollajen lifleri)</li>
+<li><strong>Alveol yüzeyini kaplayan sıvının yüzey gerilimi</strong> nedeniyle oluşan elastik güçler</li>
+</ol>
+
+<h3>🧴 SÜRFAKTAN - Hayat Kurtaran Madde</h3>
+
+<div class="onemli">
+<h4>🎯 Sürfaktan Nedir?</h4>
+<p>Alveol yüzeyinin <strong>lipoprotein karışımı bir madde</strong> (sürfaktan) içermesi nedeniyle yüzey gerilimi beklenenden çok düşüktür.</p>
+<p><strong>Tip II pnömosit (alveoler) hücrelerinden salgılanır.</strong></p>
+</div>
+
+<h4>📊 Sürfaktanın Bileşimi:</h4>
+
+<table>
+<thead>
+<tr><th>Bileşen</th><th>Oran</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Dipalmitolfosfatidil kolin</strong></td><td>%62</td></tr>
+<tr><td>Nötral yağ</td><td>%13</td></tr>
+<tr><td>Fosfolipid</td><td>%10</td></tr>
+<tr><td>Protein</td><td>%8</td></tr>
+<tr><td>Fosfatidil glisin</td><td>%5</td></tr>
+</tbody>
+</table>
+
+<h4>⚖️ Laplace Yasası:</h4>
+
+<div class="bilgi-kutu">
+<p><strong>Laplace Yasası:</strong> Alveoller soluk verme sırasında küçüldüğünde, yüzey gerilimi azaltılmazsa <strong>kollabe olur</strong> (sönerler).</p>
+<p>Sürfaktan, alveol boyutlarından bağımsız olarak yüzey gerilimini azaltarak küçük alveollerin çökmesini önler.</p>
+</div>
+
+<h3>🍼 Respiratuar Distres Sendromu (Hyalin Membran Hastalığı)</h3>
+
+<div class="onemli">
+<h4>🏥 Klinik Önemi:</h4>
+<ul>
+<li><strong>Prematüre bebeklerin</strong> alveollerinde çok az veya hiç sürfaktan bulunmaz</li>
+<li>Bu nedenle böyle bebeklerin akciğerleri <strong>30 mmHg veya daha fazla düzeyde bir basınçla aşırı büzülme eğilimindedir</strong></li>
+<li>Bu bebekler soluk almak için çok efor sarfederler</li>
+<li>Çünkü her soluk alışlarında alveollerini şişirmek zorunda kalırlar</li>
+</ul>
+<p><strong>Tedavi:</strong> Sentetik veya doğal sürfaktan verilir.</p>
+</div>
+
+<h3>💨 Alveoler Ventilasyon</h3>
+
+<div class="tanım">
+<h4>Alveoler Ventilasyon Nedir?</h4>
+<p>Akciğerlerde gaz değişiminin yapıldığı pulmoner kapillerlere en yakın bölümlerindeki <strong>havanın sürekli yenilenmesidir</strong>.</p>
+</div>
+
+<h4>🕳️ Ölü Boşluk:</h4>
+
+<ul>
+<li><strong>Anatomik ölü boşluk:</strong> ≈150 ml (iletim yolları: ağız, burun, trakea, bronşlar - gaz değişimi yapılmayan kısımlar)</li>
+<li><strong>Fizyolojik ölü boşluk</strong> = Anatomik ölü boşluk + Alveoler ölü boşluk</li>
+</ul>
+
+<h3>🩸 Pulmoner Dolaşım</h3>
+
+<div class="bilgi-kutu">
+<h4>📊 Önemli Sayılar:</h4>
+<ul>
+<li>Akciğerlerdeki kanın <strong>%99'u</strong> pulmoner arterlerden gelir</li>
+<li>Akciğerlerdeki kanın <strong>%1-2'si</strong> bronşial ve sistemik arterlerden gelir</li>
+<li>Herhangi bir anda toplam kanın <strong>%9'u</strong> pulmoner dolaşımdadır</li>
+</ul>
+</div>
+
+<h4>📏 Pulmoner Arter Basınçları:</h4>
+
+<table>
+<thead>
+<tr><th>Basınç</th><th>Değer</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Sistolik pulmoner arter basıncı</strong></td><td>25 mmHg</td></tr>
+<tr><td><strong>Diyastolik pulmoner arter basıncı</strong></td><td>8 mmHg</td></tr>
+<tr><td><strong>Ortalama pulmoner arter basıncı</strong></td><td><strong>15 mmHg</strong></td></tr>
+</tbody>
+</table>
+
+<h3>🌫️ Atmosfer Havasının Bileşimi</h3>
+
+<div class="formul">
+<strong>Atmosfer Toplam Basıncı (P) = 760 mmHg</strong>
+</div>
+
+<table>
+<thead>
+<tr><th>Gaz</th><th>Yüzde</th><th>Parsiyel Basınç</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Azot (N₂)</strong></td><td>%79</td><td>P<sub>N2</sub> = 0.79 × 760 = <strong>597 mmHg</strong></td></tr>
+<tr><td><strong>Oksijen (O₂)</strong></td><td>%21</td><td>P<sub>O2</sub> = 0.21 × 760 = <strong>159 mmHg</strong></td></tr>
+<tr><td><strong>Karbondioksit (CO₂)</strong></td><td>%0.04</td><td>P<sub>CO2</sub> = 0.0004 × 760 = 0.3 mmHg</td></tr>
+<tr><td><strong>Su buharı (H₂O)</strong></td><td>%0.4</td><td>P<sub>H2O</sub> = 3 mmHg</td></tr>
+</tbody>
+</table>
+
+<h3>🔄 Eksternal (Dış) Solunum</h3>
+
+<div class="tanım">
+<p><strong>Alveol ile kapiller kan arasında gaz değişimi → Dış solunum</strong></p>
+</div>
+
+<h4>📊 Sistemik Kanda Normal Gaz Basınçları:</h4>
+
+<table>
+<thead>
+<tr><th>Gaz</th><th>Alveoller</th><th>Arteriyel Kan</th><th>Venöz Kan</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>PO₂</strong></td><td>104 mmHg</td><td><strong>95 mmHg</strong></td><td>40 mmHg</td></tr>
+<tr><td><strong>PCO₂</strong></td><td>40 mmHg</td><td><strong>40 mmHg</strong></td><td>45 mmHg</td></tr>
+</tbody>
+</table>
+
+<div class="onemli">
+<h4>💡 Nasıl Anlamlı:</h4>
+<ul>
+<li>Alveollerdeki yüksek O₂ (104 mmHg), kandaki düşük O₂'ye (40 mmHg) geçer → <strong>O₂ kana alınır</strong></li>
+<li>Venöz kandaki yüksek CO₂ (45 mmHg), alveollerdeki düşük CO₂'ye (40 mmHg) geçer → <strong>CO₂ alveollere atılır</strong></li>
+</ul>
+</div>
+
+<h3>🫁 Solunum Membranında Gaz Difüzyonunu Etkileyen Unsurlar</h3>
+
+<ol>
+<li><strong>Membranın kalınlığı</strong> (kalınlaşma difüzyonu azaltır - örneğin fibrozis)</li>
+<li><strong>Membran yüzeyi</strong> (amfizemde yüzey azalır)</li>
+<li><strong>Membrandan gazın difüzyon katsayısı</strong></li>
+<li><strong>Membranın iki tarafı arasındaki basınç farkı</strong></li>
+</ol>
+
+<h3>🧱 Solunum Membranının 6 Tabakası</h3>
+
+<ol>
+<li><strong>Sürfaktan + sıvı</strong> (en iç katman)</li>
+<li><strong>Alveolar membran</strong> (tip I pnömosit)</li>
+<li><strong>İnterstisyel sıvı</strong></li>
+<li><strong>Kapiller membran</strong> (endotel)</li>
+<li><strong>Plazma</strong></li>
+<li><strong>Eritrositler</strong></li>
+</ol>
+
+<h3>💉 Oksijenin Kanda Taşınması</h3>
+
+<div class="info-cards">
+<div class="info-card card-pink">
+<strong>%97</strong>
+Hemoglobin ile kimyasal bileşik halinde (HbO₂)<br>
+Eritrosit içinde
+</div>
+<div class="info-card card-blue">
+<strong>%3</strong>
+Plazma ve hücre sıvısında çözünmüş halde<br>
+(PaO₂'yi oluşturur)
+</div>
+</div>
+
+<h3>📈 Hemoglobin-O₂ Disosiyasyon Eğrisi</h3>
+
+<div class="tanım">
+<h4>Disosiyasyon Eğrisi Nedir?</h4>
+<p>PO₂ ile <strong>hemoglobinin O₂ taşıma gücü (% doygunluğu)</strong> arasındaki ilişkiyi gösteren eğridir. Eğri <strong>sigmoidal (S-şekilli)</strong>dir.</p>
+</div>
+
+<h4>🔄 O₂-Hb Disosiyasyon Eğrisini Etkileyen Faktörler:</h4>
+
+<div class="bilgi-kutu">
+<h4>Eğriyi SAĞA kaydıranlar (O₂ salınımı artar):</h4>
+<ul>
+<li>⬆ PCO₂ (Bohr etkisi)</li>
+<li>⬇ pH (asidoz)</li>
+<li>⬆ Sıcaklık</li>
+<li>⬆ 2,3-BPG (2,3-difosfogliserat)</li>
+</ul>
+
+<h4 style="margin-top:15px;">Eğriyi SOLA kaydıranlar (O₂ affinitesi artar):</h4>
+<ul>
+<li>⬇ PCO₂</li>
+<li>⬆ pH (alkaloz)</li>
+<li>⬇ Sıcaklık</li>
+<li>⬇ 2,3-BPG</li>
+<li>Fetal hemoglobin (HbF)</li>
+</ul>
+</div>
+
+<h3>💨 Karbondioksitin Kanda Taşınması</h3>
+
+<p>CO₂, 3 farklı şekilde kanda taşınır:</p>
+
+<table>
+<thead>
+<tr><th>Taşınma Şekli</th><th>Yüzde</th><th>Mekanizma</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Bikarbonat iyonu (HCO₃⁻) halinde</strong></td><td><strong>%70</strong></td><td>Alyuvarlarda CO₂ + H₂O → (karbonik anhidraz ile) → H₂CO₃ → HCO₃⁻ + H⁺</td></tr>
+<tr><td><strong>Hemoglobine bağlı (karbaminohemoglobin)</strong></td><td>%23</td><td>HbCO₂ oluşur (geri dönüşümlü)</td></tr>
+<tr><td><strong>Plazmada erimiş halde</strong></td><td>%7</td><td>Çözünmüş CO₂</td></tr>
+</tbody>
+</table>
+
+<div class="onemli">
+<h4>🔑 Anahtar Enzim: Karbonik Anhidraz (CA)</h4>
+<p>Alyuvarlarda CO₂ ve H₂O'nun <strong>karbonik anhidrazın etkisi altında</strong> geri dönüşümlü birleşmeleri sonucu H₂CO₃ üzerinden HCO₃⁻ oluşur.</p>
+<div class="formul">
+CO₂ + H₂O ⇌ (CA) ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻
+</div>
+</div>
+
+<p><strong>Önemli:</strong> PCO₂'nin doku kapillerlerine göre daha düşük olduğu alveollerde Hb, CO₂'i kolayca bırakır.</p>
+
+<h3>🔁 İnternal (İç) Solunum</h3>
+
+<div class="tanım">
+<p><strong>Kapiller kan ile dokular arasında gerçekleşen gaz değişimi → İç solunum</strong></p>
+<p>Dokulara O₂ verilir, CO₂ alınır.</p>
+</div>
+
+<h3>🧠 Solunum Sisteminin Sinirsel Regülasyonu</h3>
+
+<div class="tanım">
+<h4>Solunum Regülasyonunun 3 Amacı:</h4>
+<ol>
+<li>Organizmaya gerekli olan <strong>O₂'yi sağlamak</strong></li>
+<li>Metabolizma sonucu dokularda oluşan <strong>CO₂'yi akciğerler aracılığı ile atmosfer havasına atmak</strong></li>
+<li><strong>H⁺ düzeyini</strong> dokularda ve kanda dar sınırlar içinde sabit tutarak <strong>homeostazisi korumak</strong></li>
+</ol>
+</div>
+
+<h4>🏗️ Solunum Merkezleri (Beyin Sapında):</h4>
+
+<table>
+<thead>
+<tr><th>Merkez</th><th>Konum</th><th>Fonksiyon</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Pnömotaksik merkez</strong></td><td>Pons üst bölümü</td><td><strong>İnspirasyon süresini kontrol eder</strong></td></tr>
+<tr><td><strong>Apnöstik merkez</strong></td><td>Pons alt bölümü</td><td>İnspirasyon rampa sinyallerinin kesilmesini <strong>önler</strong> (inspirasyonu uzatır)</td></tr>
+<tr><td><strong>Dorsal solunum grubu</strong></td><td>Medulla</td><td>İnspirasyonun ana kontrol merkezi</td></tr>
+<tr><td><strong>Ventral solunum grubu</strong></td><td>Medulla</td><td>Hem inspirasyon hem ekspirasyon (zorlu durumlarda)</td></tr>
+</tbody>
+</table>
+
+<h3>🔍 Kemoreseptörler</h3>
+
+<h4>🏛️ Merkezi Kemoreseptörler:</h4>
+<ul>
+<li><strong>Yer:</strong> Merkezi kemoduyar alan, medullanın (beyin sapı) arka yüzündedir</li>
+<li><strong>Duyarlı olduğu:</strong> Başlıca H⁺ ve CO₂ seviyelerine</li>
+</ul>
+
+<h4>🌐 Periferik Kemoreseptörler:</h4>
+<ul>
+<li><strong>Yer:</strong> Karotid ve daha az sayıda aortanın çatallanma noktasında bulunur</li>
+<li><strong>Duyarlı olduğu:</strong> <strong>Özellikle O₂ düzeyindeki dalgalanmalara</strong></li>
+</ul>
+
+<div class="bilgi-kutu">
+<h4>📊 Özet:</h4>
+<ul>
+<li><strong>Merkezi (medulla):</strong> CO₂ ve H⁺'ya duyarlı</li>
+<li><strong>Periferik (karotid + aorta):</strong> O₂'ye duyarlı</li>
+</ul>
+</div>
+
+<h3>🎵 Spontan Solunum</h3>
+
+<div class="tanım">
+<p>Solunum kaslarını innerve eden <strong>motor nöronların ritmik deşarjı</strong> ile meydana gelir.</p>
+<p>Dinlenim ritminin derinlik ve sıklığı, akciğer ve göğüs duvarında bulunan <strong>mekanoreseptörlerden gelen geri bildirim</strong> ile sağlanır.</p>
+</div>
+
+<div class="onemli">
+<h4>🚬 Son Not - Sigara ve Akciğer Sağlığı:</h4>
+<p>Sigara içenlerin akciğeri, içmeyenlerinkiyle kıyaslandığında görsel olarak dramatik bir farklılık gösterir. Sigara dumanı alveolleri hasara uğratır, silyaların fonksiyonunu bozar ve akciğer kanseri riskini dramatik şekilde artırır.</p>
+</div>
+
+</section>
+
+<!-- SOLUNUM TESTİ -->
+<div class="quiz-container" id="test4">
+<h3>📝 BÖLÜM 4 TESTİ: SOLUNUM SİSTEMİ (20 SORU)</h3>
+
+<div class="skor-panel">
+<h4>🎯 Skorun:</h4>
+<div class="skor-deger"><span id="skor4">0</span> / 20</div>
+<div class="progress-bar"><div class="progress-fill" id="progress4"></div></div>
+</div>
+
+<div class="soru" data-test="4">
+<div class="soru-basligi">1. Solunum sisteminin birincil görevi nedir?</div>
+<div class="secenek" data-dogru="false">A) Kan pH'sını düzenlemek</div>
+<div class="secenek" data-dogru="false">B) Havayı ısıtmak</div>
+<div class="secenek" data-dogru="true">C) İç ve dış ortam arasında gaz alışverişini sağlamak</div>
+<div class="secenek" data-dogru="false">D) Yabancı maddelere karşı savunma</div>
+<div class="secenek" data-dogru="false">E) Kan depolamak</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - Solunum sisteminin birincil görevi iç ve dış ortam arasında gaz alışverişini sağlamaktır. Diğerleri ikincil görevlerdir.</div>
+</div>
+
+<div class="soru" data-test="4">
+<div class="soru-basligi">2. Her akciğerde yaklaşık kaç milyon alveol bulunur?</div>
+<div class="secenek" data-dogru="false">A) 10 milyon</div>
+<div class="secenek" data-dogru="false">B) 50 milyon</div>
+<div class="secenek" data-dogru="false">C) 100 milyon</div>
+<div class="secenek" data-dogru="true">D) 300 milyon</div>
+<div class="secenek" data-dogru="false">E) 1 milyar</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: D</strong> - Her akciğerde ~300 milyon alveol bulunur. Toplam gaz değişim yüzeyi 70 m² (bir tenis kortu kadar!) kadardır.</div>
+</div>
+
+<div class="soru" data-test="4">
+<div class="soru-basligi">3. Sempatik uyarı bronşiollerde hangi etkiyi yapar?</div>
+<div class="secenek" data-dogru="true">A) Genişleme (bronkodilatasyon)</div>
+<div class="secenek" data-dogru="false">B) Daralma (bronkokonstriksiyon)</div>
+<div class="secenek" data-dogru="false">C) Etkisiz kalır</div>
+<div class="secenek" data-dogru="false">D) Sadece mukus artırır</div>
+<div class="secenek" data-dogru="false">E) Bronşların rüptürüne yol açar</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: A</strong> - Sempatik sistem (NA, A) bronşları genişletir. Parasempatik (ACh) ise daraltır. Astım krizlerinde sempatomimetikler (ör. salbutamol) kullanılır.</div>
+</div>
+
+<div class="soru" data-test="4">
+<div class="soru-basligi">4. Normal bir yetişkinde soluk hacmi (tidal volüm) kaç ml'dir?</div>
+<div class="secenek" data-dogru="false">A) 250 ml</div>
+<div class="secenek" data-dogru="true">B) 500 ml</div>
+<div class="secenek" data-dogru="false">C) 1000 ml</div>
+<div class="secenek" data-dogru="false">D) 2000 ml</div>
+<div class="secenek" data-dogru="false">E) 3500 ml</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Normal soluk hacmi (Tidal volüm) ~500 ml'dir. Her normal nefeste alınan veya verilen hava hacmidir.</div>
+</div>
+
+<div class="soru" data-test="4">
+<div class="soru-basligi">5. Rezidüel (tortu) hacim kaç ml'dir?</div>
+<div class="secenek" data-dogru="false">A) 500 ml</div>
+<div class="secenek" data-dogru="true">B) 1200 ml</div>
+<div class="secenek" data-dogru="false">C) 2400 ml</div>
+<div class="secenek" data-dogru="false">D) 3100 ml</div>
+<div class="secenek" data-dogru="false">E) 4800 ml</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Rezidüel hacim ~1200 ml'dir. En zorlu ekspirasyondan sonra bile akciğerlerde kalan hava hacmidir. Akciğerlerin tamamen çökmesini önler.</div>
+</div>
+
+<div class="soru" data-test="4">
+<div class="soru-basligi">6. Vital kapasite formülü hangisidir?</div>
+<div class="secenek" data-dogru="false">A) TV + RV</div>
+<div class="secenek" data-dogru="false">B) IRV + ERV</div>
+<div class="secenek" data-dogru="true">C) TV + IRV + ERV</div>
+<div class="secenek" data-dogru="false">D) TV + IRV + ERV + RV</div>
+<div class="secenek" data-dogru="false">E) ERV + RV</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - Vital Kapasite = TV (500) + IRV (3100) + ERV (1200) ≈ 4600-4800 ml. Bir kişinin zorlu bir ekspirasyonla çıkarabildiği maksimum hava hacmidir. Total kapasite = VC + RV.</div>
+</div>
+
+<div class="soru" data-test="4">
+<div class="soru-basligi">7. Normal bir yetişkinde solunum dakika hacmi ne kadardır?</div>
+<div class="secenek" data-dogru="false">A) 2 L/dk</div>
+<div class="secenek" data-dogru="false">B) 4 L/dk</div>
+<div class="secenek" data-dogru="true">C) 6 L/dk</div>
+<div class="secenek" data-dogru="false">D) 10 L/dk</div>
+<div class="secenek" data-dogru="false">E) 15 L/dk</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - Solunum Dakika Hacmi = TV × Frekans = 500 ml × 12/dk = 6 L/dk. Bu, dakikada solunan toplam hava hacmidir.</div>
+</div>
+
+<div class="soru" data-test="4">
+<div class="soru-basligi">8. İntraplevral basınç (normal dinlenim) nasıldır?</div>
+<div class="secenek" data-dogru="false">A) Atmosferik basınca eşittir</div>
+<div class="secenek" data-dogru="false">B) Atmosferik basınçtan yüksektir</div>
+<div class="secenek" data-dogru="true">C) Atmosferik basınçtan düşüktür (negatif)</div>
+<div class="secenek" data-dogru="false">D) Sıfırdır</div>
+<div class="secenek" data-dogru="false">E) Sürekli değişir</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - İntraplevral basınç NORMALDE NEGATİFTİR. Akciğerlerin elastik lifleri içe çeker, bu plevral aralığı büyültür ve negatif basınç oluşur. Bu, akciğerlerin açık kalmasını sağlar.</div>
+</div>
+
+<div class="soru" data-test="4">
+<div class="soru-basligi">9. İnspirasyon sırasında diafragmaya ne olur?</div>
+<div class="secenek" data-dogru="false">A) Gevşer</div>
+<div class="secenek" data-dogru="true">B) Kasılır</div>
+<div class="secenek" data-dogru="false">C) Hareket etmez</div>
+<div class="secenek" data-dogru="false">D) Yukarı doğru hareket eder</div>
+<div class="secenek" data-dogru="false">E) Sola kayar</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - İnspirasyonda diafragma ve eksternal interkostal kaslar KASILIR. Diafragma aşağı iner, göğüs kafesi genişler, torasik hacim artar ve hava akciğerlere dolar.</div>
+</div>
+
+<div class="soru" data-test="4">
+<div class="soru-basligi">10. Sürfaktan hangi hücrelerden salgılanır?</div>
+<div class="secenek" data-dogru="false">A) Tip I pnömosit</div>
+<div class="secenek" data-dogru="true">B) Tip II pnömosit (tip II epitel hücreleri)</div>
+<div class="secenek" data-dogru="false">C) Alveoler makrofajlar</div>
+<div class="secenek" data-dogru="false">D) Endotel hücreleri</div>
+<div class="secenek" data-dogru="false">E) Mast hücreleri</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Sürfaktan Tip II pnömosit (alveoler epitel) hücrelerinden salgılanır. Tip I hücreler gaz değişiminden sorumludur. Sürfaktanın ana bileşeni dipalmitolfosfatidil kolindir (%62).</div>
+</div>
+
+<div class="soru" data-test="4">
+<div class="soru-basligi">11. Respiratuar distres sendromunun (hyalin membran hastalığı) temel nedeni nedir?</div>
+<div class="secenek" data-dogru="false">A) Alveol sayısının azlığı</div>
+<div class="secenek" data-dogru="true">B) Prematüre bebeklerde sürfaktan eksikliği</div>
+<div class="secenek" data-dogru="false">C) Hemoglobin eksikliği</div>
+<div class="secenek" data-dogru="false">D) Pulmoner arter tıkanıklığı</div>
+<div class="secenek" data-dogru="false">E) Diafragma paralizi</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Prematüre bebeklerde alveollerde sürfaktan az veya yoktur. Yüzey gerilimi yüksek olduğundan alveoller kollabe olur, bebek nefes almakta çok zorlanır. Tedavisinde sürfaktan uygulanır.</div>
+</div>
+
+<div class="soru" data-test="4">
+<div class="soru-basligi">12. Atmosfer havasında oksijenin parsiyel basıncı yaklaşık ne kadardır?</div>
+<div class="secenek" data-dogru="false">A) 40 mmHg</div>
+<div class="secenek" data-dogru="false">B) 95 mmHg</div>
+<div class="secenek" data-dogru="false">C) 104 mmHg</div>
+<div class="secenek" data-dogru="true">D) 159 mmHg</div>
+<div class="secenek" data-dogru="false">E) 597 mmHg</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: D</strong> - Atmosferde %21 O₂ vardır. PO₂ = 0.21 × 760 = 159 mmHg. Alveollerde 104, arter kanında 95, venöz kanda 40 mmHg'ye düşer.</div>
+</div>
+
+<div class="soru" data-test="4">
+<div class="soru-basligi">13. Ortalama pulmoner arter basıncı ne kadardır?</div>
+<div class="secenek" data-dogru="false">A) 5 mmHg</div>
+<div class="secenek" data-dogru="true">B) 15 mmHg</div>
+<div class="secenek" data-dogru="false">C) 40 mmHg</div>
+<div class="secenek" data-dogru="false">D) 90 mmHg</div>
+<div class="secenek" data-dogru="false">E) 100 mmHg</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Ortalama pulmoner arter basıncı 15 mmHg'dir (sistolik 25, diyastolik 8). Sistemik OAB'nin (~100 mmHg) sadece 1/6-1/7'si kadardır.</div>
+</div>
+
+<div class="soru" data-test="4">
+<div class="soru-basligi">14. Kanda oksijenin yüzde kaçı hemoglobine bağlı olarak taşınır?</div>
+<div class="secenek" data-dogru="false">A) %50</div>
+<div class="secenek" data-dogru="false">B) %70</div>
+<div class="secenek" data-dogru="false">C) %85</div>
+<div class="secenek" data-dogru="true">D) %97</div>
+<div class="secenek" data-dogru="false">E) %100</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: D</strong> - O₂'nin %97'si hemoglobine bağlı (HbO₂), %3'ü plazmada çözünmüş halde taşınır. Plazmadaki çözünmüş kısım PaO₂'yi oluşturur.</div>
+</div>
+
+<div class="soru" data-test="4">
+<div class="soru-basligi">15. Karbondioksit kanda en fazla hangi formda taşınır?</div>
+<div class="secenek" data-dogru="false">A) Çözünmüş CO₂ olarak (%7)</div>
+<div class="secenek" data-dogru="false">B) Karbaminohemoglobin olarak (%23)</div>
+<div class="secenek" data-dogru="true">C) Bikarbonat iyonu olarak (%70)</div>
+<div class="secenek" data-dogru="false">D) Karbonat olarak</div>
+<div class="secenek" data-dogru="false">E) Karbonmonoksit olarak</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - CO₂'nin %70'i bikarbonat (HCO₃⁻) olarak taşınır. Alyuvarlarda karbonik anhidraz enzimi: CO₂ + H₂O → H₂CO₃ → H⁺ + HCO₃⁻</div>
+</div>
+
+<div class="soru" data-test="4">
+<div class="soru-basligi">16. Bikarbonat oluşumunu katalize eden enzim hangisidir?</div>
+<div class="secenek" data-dogru="false">A) Aldolaz</div>
+<div class="secenek" data-dogru="false">B) Peroksidaz</div>
+<div class="secenek" data-dogru="true">C) Karbonik anhidraz</div>
+<div class="secenek" data-dogru="false">D) ATPaz</div>
+<div class="secenek" data-dogru="false">E) Amilaz</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - Karbonik anhidraz (CA) enzimi alyuvarlarda bulunur ve CO₂ + H₂O ⇌ H₂CO₃ reaksiyonunu hızla katalize eder. Bu enzim asit-baz dengesinde kritiktir.</div>
+</div>
+
+<div class="soru" data-test="4">
+<div class="soru-basligi">17. Anatomik ölü boşluk yaklaşık kaç ml'dir?</div>
+<div class="secenek" data-dogru="false">A) 50 ml</div>
+<div class="secenek" data-dogru="false">B) 100 ml</div>
+<div class="secenek" data-dogru="true">C) 150 ml</div>
+<div class="secenek" data-dogru="false">D) 300 ml</div>
+<div class="secenek" data-dogru="false">E) 500 ml</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: C</strong> - Anatomik ölü boşluk yaklaşık 150 ml'dir. Bu, iletim yollarında (ağız, burun, trakea, bronşlar) bulunan ve gaz değişimine katılmayan hava hacmidir.</div>
+</div>
+
+<div class="soru" data-test="4">
+<div class="soru-basligi">18. Merkezi kemoreseptörler hangi bölgede bulunur ve neye duyarlıdır?</div>
+<div class="secenek" data-dogru="true">A) Medulla - CO₂ ve H⁺'ya duyarlı</div>
+<div class="secenek" data-dogru="false">B) Karotid cisim - O₂'ye duyarlı</div>
+<div class="secenek" data-dogru="false">C) Aort - O₂'ye duyarlı</div>
+<div class="secenek" data-dogru="false">D) Akciğer - CO₂'ye duyarlı</div>
+<div class="secenek" data-dogru="false">E) Kalp - H⁺'ya duyarlı</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: A</strong> - Merkezi kemoreseptörler medullanın arka yüzünde olup CO₂ ve H⁺'ya duyarlıdır. Periferik kemoreseptörler (karotid ve aorta çatallanması) ise O₂'ye duyarlıdır.</div>
+</div>
+
+<div class="soru" data-test="4">
+<div class="soru-basligi">19. Pnömotaksik merkezin ana fonksiyonu nedir?</div>
+<div class="secenek" data-dogru="false">A) Ekspirasyon süresini kontrol etmek</div>
+<div class="secenek" data-dogru="true">B) İnspirasyon süresini kontrol etmek</div>
+<div class="secenek" data-dogru="false">C) Öksürük refleksini yönetmek</div>
+<div class="secenek" data-dogru="false">D) Hıçkırık oluşturmak</div>
+<div class="secenek" data-dogru="false">E) Solunumu tamamen durdurmak</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Pnömotaksik merkez (ponsun üst bölümünde) başlıca inspirasyon süresini kontrol eder (kısaltır). Apnöstik merkez ise inspirasyon sinyallerinin kesilmesini ÖNLER (yani uzatır).</div>
+</div>
+
+<div class="soru" data-test="4">
+<div class="soru-basligi">20. O₂-Hb disosiyasyon eğrisi SAĞA kaydığında ne olur?</div>
+<div class="secenek" data-dogru="false">A) Hemoglobinin O₂ affinitesi artar</div>
+<div class="secenek" data-dogru="true">B) Hemoglobinin O₂ affinitesi azalır, dokulara daha fazla O₂ bırakılır</div>
+<div class="secenek" data-dogru="false">C) Dolaşımdaki hemoglobin sayısı artar</div>
+<div class="secenek" data-dogru="false">D) CO₂ taşınması durur</div>
+<div class="secenek" data-dogru="false">E) Solunum durur</div>
+<div class="aciklama">✅ <strong>Doğru Cevap: B</strong> - Eğri sağa kayarsa hemoglobinin O₂ affinitesi azalır, dokulara daha fazla O₂ bırakılır. Sağa kaydıranlar: ⬆CO₂ (Bohr etkisi), ⬇pH (asidoz), ⬆sıcaklık, ⬆2,3-BPG.</div>
+</div>
+
+<button class="btn-reset" onclick="resetQuiz(4)">🔄 Testi Sıfırla</button>
+</div>
+
+</div> <!-- container sonu -->
+
+<footer>
+<h3>🎓 Tebrikler! Çalışmanı Tamamladın!</h3>
+<p>Bu notlar, Doç. Dr. Sadettin DEMİREL'in BUÜ Tıp Fakültesi Fizyoloji AD ders materyallerinden hazırlanmıştır.</p>
+<p><strong>📚 Toplam: 4 Konu + 80 Test Sorusu</strong></p>
+<p>💡 Başarılar! Fizyoloji yolculuğunda kolaylıklar dilerim!</p>
+<p style="margin-top:20px; opacity:0.8; font-size:0.9em;">🫀 Dolaşım • 🔬 Fizyolojiye Giriş • 💪 Sinir-Kas • 🫁 Solunum</p>
+</footer>
+
+<script>
+// Quiz interaktivitesi
+document.querySelectorAll('.secenek').forEach(secenek => {
+    secenek.addEventListener('click', function() {
+        const soru = this.closest('.soru');
+        
+        // Zaten cevaplanmışsa tekrar tıklamayı engelle
+        if (soru.dataset.answered === 'true') return;
+        soru.dataset.answered = 'true';
+        
+        const testNum = soru.dataset.test;
+        const isCorrect = this.dataset.dogru === 'true';
+        
+        if (isCorrect) {
+            this.classList.add('dogru');
+            soru.dataset.correct = 'true';
+        } else {
+            this.classList.add('yanlis');
+            soru.dataset.correct = 'false';
+            // Doğru cevabı da işaretle (öğrenme amaçlı)
+            const dogruSecenek = soru.querySelector('[data-dogru="true"]');
+            if (dogruSecenek) {
+                dogruSecenek.classList.add('dogru');
+            }
+        }
+        
+        // Tüm seçenekleri pasifleştir (görsel olarak)
+        soru.querySelectorAll('.secenek').forEach(s => {
+            s.style.cursor = 'default';
+            s.style.pointerEvents = 'none';
+        });
+        
+        // Açıklamayı göster
+        const aciklama = soru.querySelector('.aciklama');
+        if (aciklama) {
+            aciklama.classList.add('goster');
+        }
+        
+        // Skoru ve progress barı güncelle
+        guncelleSkor(testNum);
+    });
+});
+
+function guncelleSkor(testNum) {
+    const testContainer = document.getElementById('test' + testNum);
+    const tumSorular = testContainer.querySelectorAll('.soru');
+    const cevaplananSorular = testContainer.querySelectorAll('.soru[data-answered="true"]');
+    
+    // Doğru cevaplanan soru sayısı
+    const dogruCevaplar = testContainer.querySelectorAll('.soru[data-correct="true"]');
+    const dogruSayisi = dogruCevaplar.length;
+    
+    // Skor güncelle
+    const skorElem = document.getElementById('skor' + testNum);
+    if (skorElem) {
+        skorElem.textContent = dogruSayisi;
+    }
+    
+    // Progress bar güncelle (cevaplanan soru sayısına göre)
+    const progressElem = document.getElementById('progress' + testNum);
+    if (progressElem) {
+        const yuzde = (cevaplananSorular.length / tumSorular.length) * 100;
+        progressElem.style.width = yuzde + '%';
+    }
+}
+
+function resetQuiz(testNum) {
+    const testContainer = document.getElementById('test' + testNum);
+    if (!testContainer) return;
+    
+    const sorular = testContainer.querySelectorAll('.soru');
+    sorular.forEach(soru => {
+        // Cevaplanma durumunu sıfırla
+        delete soru.dataset.answered;
+        delete soru.dataset.correct;
+        
+        // Seçenek sınıflarını temizle
+        soru.querySelectorAll('.secenek').forEach(secenek => {
+            secenek.classList.remove('dogru', 'yanlis');
+            secenek.style.cursor = 'pointer';
+            secenek.style.pointerEvents = 'auto';
+        });
+        
+        // Açıklamayı gizle
+        const aciklama = soru.querySelector('.aciklama');
+        if (aciklama) {
+            aciklama.classList.remove('goster');
+        }
+    });
+    
+    // Skor ve progress sıfırla
+    const skorElem = document.getElementById('skor' + testNum);
+    if (skorElem) skorElem.textContent = '0';
+    
+    const progressElem = document.getElementById('progress' + testNum);
+    if (progressElem) progressElem.style.width = '0%';
+    
+    // En üste kaydır
+    testContainer.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+// Yumuşak kaydırma için içindekiler menüsü linkleri
+document.querySelectorAll('.icindekiler a').forEach(link => {
+    link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const targetId = this.getAttribute('href').substring(1);
+        const target = document.getElementById(targetId);
+        if (target) {
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+    });
+});
+
+console.log('✅ Fizyoloji Notları başarıyla yüklendi!');
+console.log('📚 4 Konu | 📝 80 Soru Hazır');
+</script>
+
+</body>
+</html>
